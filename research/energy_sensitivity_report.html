@@ -1,0 +1,174 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2025 PJM/MISO sensitivity analysis</title>
+<style>body{font:16px/1.55 system-ui,sans-serif;margin:0;color:#172b3a;background:#f4f6f8}main{max-width:1260px;margin:auto;padding:32px}h1{font-size:30px;line-height:1.2}h2{font-size:22px}.intro{max-width:1000px}.note{border-left:3px solid #0072B2;padding:12px 18px;background:white}select{padding:9px;font:inherit}svg{width:100%;height:auto;background:white}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;background:white;font-size:14px}caption{text-align:left;padding:14px 0;font-weight:600}th,td{padding:11px 12px;border-bottom:1px solid #dce3e8;text-align:right;white-space:nowrap}th:first-child{text-align:left}thead{background:#e7edf2}tbody th{font-weight:500}details{margin:25px 0}li{margin-bottom:8px}a{color:#006a9e}.small{font-size:13px;color:#526674}[hidden]{display:none!important}</style>
+<main><p><a href="model_assumptions.html">Assumptions and historical sources</a> · <a href="aep_dct_report.html">Ohio Power Company (AEP Ohio) tariff case study: minimum demand, ramp, exit and collateral</a></p><h1>What changes the annual electricity bill?</h1><p class="intro">2025 PJM AEP–Dayton Hub and MISO Indiana Hub. Gas ±30%, capacity ±50%, and 20% peak-hour curtailment. Dollar values are modeled customer contract costs, not supplier offers.</p>
+<div class="note"><strong>Read the two flexibility cases separately.</strong> Energy-only assumes no capacity savings. The second case adds a hypothetical capacity allocation reduction from 75 MW to 60 MW; it is an annualized future-billing scenario, not guaranteed 2025 savings.</div>
+<p><label for="offer">Contract: </label><select id="offer"><option value="offer-0" >Fixed price</option><option value="offer-1" selected>Index plus adder</option><option value="offer-2" >Block plus index</option></select></p><section class="offer" id="offer-0" ><h2>Fixed price</h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 475" role="img" aria-label="2025 annual contract cost sensitivity tornado chart" font-family="Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="30" font-size="23" font-weight="700" fill="#172b3a">2025 annual cost sensitivity: PJM and MISO</text>
+<text x="30" y="54" font-size="14" fill="#526674">One input at a time; change from inflexible baseline. Contract energy rates remain locked.</text>
+<rect x="30" y="69" width="15" height="10" fill="#0072B2"/><text x="51" y="79" font-size="12">Lower-cost endpoint</text>
+<rect x="220" y="69" width="15" height="10" fill="#B26500"/><text x="241" y="79" font-size="12">Higher-cost endpoint / baseline</text>
+<text x="30" y="110" font-size="17" font-weight="700" fill="#172b3a">PJM | Fixed price</text>
+<text x="30" y="131" font-size="12" fill="#526674">Baseline $48.336 million/year</text>
+<text x="30" y="175" font-size="13" fill="#243b49">Capacity price -/+50%</text>
+<rect x="319.73" y="161" width="140.27" height="18" fill="#0072B2"><title>Capacity price -/+50%: $-2,737,500.00/year</title></rect>
+<rect x="460.00" y="161" width="140.27" height="18" fill="#B26500"><title>Capacity price -/+50%: $2,737,500.00/year</title></rect>
+<text x="675" y="191" text-anchor="end" font-size="11" fill="#526674">$-2.737m to $+2.737m</text>
+<text x="30" y="217" font-size="13" fill="#243b49">Flexible + capacity*</text>
+<rect x="403.38" y="203" width="56.62" height="18" fill="#0072B2"><title>Flexible + capacity*: $-1,105,074.16/year</title></rect>
+<text x="675" y="233" text-anchor="end" font-size="11" fill="#526674">$-1.105m to $+0.000m</text>
+<text x="30" y="259" font-size="13" fill="#243b49">Flexible: energy only</text>
+<rect x="459.48" y="245" width="1.00" height="18" fill="#0072B2"><title>Flexible: energy only: $-10,074.16/year</title></rect>
+<text x="675" y="275" text-anchor="end" font-size="11" fill="#526674">$-0.010m to $+0.000m</text>
+<text x="30" y="301" font-size="13" fill="#243b49">Gas price -/+30%</text>
+<text x="675" y="317" text-anchor="end" font-size="11" fill="#526674">$+0.000m to $+0.000m</text>
+<line x1="460.0" y1="152" x2="460.0" y2="336" stroke="#687e8c"/>
+<text x="245.0" y="358" text-anchor="middle" font-size="11" fill="#526674">-4.2</text>
+<text x="352.5" y="358" text-anchor="middle" font-size="11" fill="#526674">-2.1</text>
+<text x="460.0" y="358" text-anchor="middle" font-size="11" fill="#526674">+0.0</text>
+<text x="567.5" y="358" text-anchor="middle" font-size="11" fill="#526674">+2.1</text>
+<text x="675.0" y="358" text-anchor="middle" font-size="11" fill="#526674">+4.2</text>
+<text x="460.0" y="382" text-anchor="middle" font-size="12" fill="#243b49">Change in annual cost (USD millions)</text>
+<text x="725" y="110" font-size="17" font-weight="700" fill="#172b3a">MISO | Fixed price</text>
+<text x="725" y="131" font-size="12" fill="#526674">Baseline $47.248 million/year</text>
+<text x="725" y="175" font-size="13" fill="#243b49">Capacity price -/+50%</text>
+<rect x="1014.73" y="161" width="140.27" height="18" fill="#0072B2"><title>Capacity price -/+50%: $-2,737,500.00/year</title></rect>
+<rect x="1155.00" y="161" width="140.27" height="18" fill="#B26500"><title>Capacity price -/+50%: $2,737,500.00/year</title></rect>
+<text x="1370" y="191" text-anchor="end" font-size="11" fill="#526674">$-2.737m to $+2.737m</text>
+<text x="725" y="217" font-size="13" fill="#243b49">Flexible + capacity*</text>
+<rect x="1098.38" y="203" width="56.62" height="18" fill="#0072B2"><title>Flexible + capacity*: $-1,104,964.62/year</title></rect>
+<text x="1370" y="233" text-anchor="end" font-size="11" fill="#526674">$-1.105m to $+0.000m</text>
+<text x="725" y="259" font-size="13" fill="#243b49">Flexible: energy only</text>
+<rect x="1154.49" y="245" width="1.00" height="18" fill="#0072B2"><title>Flexible: energy only: $-9,964.62/year</title></rect>
+<text x="1370" y="275" text-anchor="end" font-size="11" fill="#526674">$-0.010m to $+0.000m</text>
+<text x="725" y="301" font-size="13" fill="#243b49">Gas price -/+30%</text>
+<text x="1370" y="317" text-anchor="end" font-size="11" fill="#526674">$+0.000m to $+0.000m</text>
+<line x1="1155.0" y1="152" x2="1155.0" y2="336" stroke="#687e8c"/>
+<text x="940.0" y="358" text-anchor="middle" font-size="11" fill="#526674">-4.2</text>
+<text x="1047.5" y="358" text-anchor="middle" font-size="11" fill="#526674">-2.1</text>
+<text x="1155.0" y="358" text-anchor="middle" font-size="11" fill="#526674">+0.0</text>
+<text x="1262.5" y="358" text-anchor="middle" font-size="11" fill="#526674">+2.1</text>
+<text x="1370.0" y="358" text-anchor="middle" font-size="11" fill="#526674">+4.2</text>
+<text x="1155.0" y="382" text-anchor="middle" font-size="12" fill="#243b49">Change in annual cost (USD millions)</text>
+<text x="30" y="442" font-size="12" fill="#526674">*Capacity benefit is a hypothetical 20% allocation reduction; not a verified tariff entitlement.</text>
+<text x="30" y="461" font-size="12" fill="#526674">Sources: 2025 PJM/MISO hourly LMPs, EIA-930 load; gas linkage and non-energy charges are modeling assumptions.</text>
+</svg><div class="scroll"><table><caption>2025 annual customer contract costs (USD); changes versus the same contract’s baseline</caption><thead><tr><th>Scenario</th><th>PJM total</th><th>PJM change</th><th>MISO total</th><th>MISO change</th></tr></thead><tbody><tr><th>Baseline: inflexible load</th><td>$48,336,105</td><td>$0</td><td>$47,247,882</td><td>$0</td></tr><tr><th>Gas price -30%</th><td>$48,336,105</td><td>$0</td><td>$47,247,882</td><td>$0</td></tr><tr><th>Gas price +30%</th><td>$48,336,105</td><td>$0</td><td>$47,247,882</td><td>$0</td></tr><tr><th>Capacity price -50%</th><td>$45,598,605</td><td>$-2,737,500</td><td>$44,510,382</td><td>$-2,737,500</td></tr><tr><th>Capacity price +50%</th><td>$51,073,605</td><td>$2,737,500</td><td>$49,985,382</td><td>$2,737,500</td></tr><tr><th>Flexible: energy savings only</th><td>$48,326,031</td><td>$-10,074</td><td>$47,237,918</td><td>$-9,965</td></tr><tr><th>Flexible + assumed capacity benefit</th><td>$47,231,031</td><td>$-1,105,074</td><td>$46,142,918</td><td>$-1,104,965</td></tr><tr><th>Gas -30%, capacity -50%, flexible*</th><td>$45,041,031</td><td>$-3,295,074</td><td>$43,952,918</td><td>$-3,294,965</td></tr><tr><th>Gas +30%, capacity +50%, inflexible</th><td>$51,073,605</td><td>$2,737,500</td><td>$49,985,382</td><td>$2,737,500</td></tr></tbody></table></div></section><section class="offer" id="offer-1" hidden><h2>Index plus adder</h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 475" role="img" aria-label="2025 annual contract cost sensitivity tornado chart" font-family="Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="30" font-size="23" font-weight="700" fill="#172b3a">2025 annual cost sensitivity: PJM and MISO</text>
+<text x="30" y="54" font-size="14" fill="#526674">One input at a time; change from inflexible baseline. Contract energy rates remain locked.</text>
+<rect x="30" y="69" width="15" height="10" fill="#0072B2"/><text x="51" y="79" font-size="12">Lower-cost endpoint</text>
+<rect x="220" y="69" width="15" height="10" fill="#B26500"/><text x="241" y="79" font-size="12">Higher-cost endpoint / baseline</text>
+<text x="30" y="110" font-size="17" font-weight="700" fill="#172b3a">PJM | Index plus adder</text>
+<text x="30" y="131" font-size="12" fill="#526674">Baseline $48.336 million/year</text>
+<text x="30" y="175" font-size="13" fill="#243b49">Gas price -/+30%</text>
+<rect x="268.04" y="161" width="191.96" height="18" fill="#0072B2"><title>Gas price -/+30%: $-3,746,476.80/year</title></rect>
+<rect x="460.00" y="161" width="191.96" height="18" fill="#B26500"><title>Gas price -/+30%: $3,746,476.80/year</title></rect>
+<text x="675" y="191" text-anchor="end" font-size="11" fill="#526674">$-3.746m to $+3.746m</text>
+<text x="30" y="217" font-size="13" fill="#243b49">Capacity price -/+50%</text>
+<rect x="319.73" y="203" width="140.27" height="18" fill="#0072B2"><title>Capacity price -/+50%: $-2,737,500.00/year</title></rect>
+<rect x="460.00" y="203" width="140.27" height="18" fill="#B26500"><title>Capacity price -/+50%: $2,737,500.00/year</title></rect>
+<text x="675" y="233" text-anchor="end" font-size="11" fill="#526674">$-2.737m to $+2.737m</text>
+<text x="30" y="259" font-size="13" fill="#243b49">Flexible + capacity*</text>
+<rect x="401.43" y="245" width="58.57" height="18" fill="#0072B2"><title>Flexible + capacity*: $-1,143,112.47/year</title></rect>
+<text x="675" y="275" text-anchor="end" font-size="11" fill="#526674">$-1.143m to $+0.000m</text>
+<text x="30" y="301" font-size="13" fill="#243b49">Flexible: energy only</text>
+<rect x="457.53" y="287" width="2.47" height="18" fill="#0072B2"><title>Flexible: energy only: $-48,112.47/year</title></rect>
+<text x="675" y="317" text-anchor="end" font-size="11" fill="#526674">$-0.048m to $+0.000m</text>
+<line x1="460.0" y1="152" x2="460.0" y2="336" stroke="#687e8c"/>
+<text x="245.0" y="358" text-anchor="middle" font-size="11" fill="#526674">-4.2</text>
+<text x="352.5" y="358" text-anchor="middle" font-size="11" fill="#526674">-2.1</text>
+<text x="460.0" y="358" text-anchor="middle" font-size="11" fill="#526674">+0.0</text>
+<text x="567.5" y="358" text-anchor="middle" font-size="11" fill="#526674">+2.1</text>
+<text x="675.0" y="358" text-anchor="middle" font-size="11" fill="#526674">+4.2</text>
+<text x="460.0" y="382" text-anchor="middle" font-size="12" fill="#243b49">Change in annual cost (USD millions)</text>
+<text x="725" y="110" font-size="17" font-weight="700" fill="#172b3a">MISO | Index plus adder</text>
+<text x="725" y="131" font-size="12" fill="#526674">Baseline $47.248 million/year</text>
+<text x="725" y="175" font-size="13" fill="#243b49">Gas price -/+30%</text>
+<rect x="963.04" y="161" width="191.96" height="18" fill="#0072B2"><title>Gas price -/+30%: $-3,746,476.80/year</title></rect>
+<rect x="1155.00" y="161" width="191.96" height="18" fill="#B26500"><title>Gas price -/+30%: $3,746,476.80/year</title></rect>
+<text x="1370" y="191" text-anchor="end" font-size="11" fill="#526674">$-3.746m to $+3.746m</text>
+<text x="725" y="217" font-size="13" fill="#243b49">Capacity price -/+50%</text>
+<rect x="1014.73" y="203" width="140.27" height="18" fill="#0072B2"><title>Capacity price -/+50%: $-2,737,500.00/year</title></rect>
+<rect x="1155.00" y="203" width="140.27" height="18" fill="#B26500"><title>Capacity price -/+50%: $2,737,500.00/year</title></rect>
+<text x="1370" y="233" text-anchor="end" font-size="11" fill="#526674">$-2.737m to $+2.737m</text>
+<text x="725" y="259" font-size="13" fill="#243b49">Flexible + capacity*</text>
+<rect x="1096.53" y="245" width="58.47" height="18" fill="#0072B2"><title>Flexible + capacity*: $-1,141,045.82/year</title></rect>
+<text x="1370" y="275" text-anchor="end" font-size="11" fill="#526674">$-1.141m to $+0.000m</text>
+<text x="725" y="301" font-size="13" fill="#243b49">Flexible: energy only</text>
+<rect x="1152.64" y="287" width="2.36" height="18" fill="#0072B2"><title>Flexible: energy only: $-46,045.82/year</title></rect>
+<text x="1370" y="317" text-anchor="end" font-size="11" fill="#526674">$-0.046m to $+0.000m</text>
+<line x1="1155.0" y1="152" x2="1155.0" y2="336" stroke="#687e8c"/>
+<text x="940.0" y="358" text-anchor="middle" font-size="11" fill="#526674">-4.2</text>
+<text x="1047.5" y="358" text-anchor="middle" font-size="11" fill="#526674">-2.1</text>
+<text x="1155.0" y="358" text-anchor="middle" font-size="11" fill="#526674">+0.0</text>
+<text x="1262.5" y="358" text-anchor="middle" font-size="11" fill="#526674">+2.1</text>
+<text x="1370.0" y="358" text-anchor="middle" font-size="11" fill="#526674">+4.2</text>
+<text x="1155.0" y="382" text-anchor="middle" font-size="12" fill="#243b49">Change in annual cost (USD millions)</text>
+<text x="30" y="442" font-size="12" fill="#526674">*Capacity benefit is a hypothetical 20% allocation reduction; not a verified tariff entitlement.</text>
+<text x="30" y="461" font-size="12" fill="#526674">Sources: 2025 PJM/MISO hourly LMPs, EIA-930 load; gas linkage and non-energy charges are modeling assumptions.</text>
+</svg><div class="scroll"><table><caption>2025 annual customer contract costs (USD); changes versus the same contract’s baseline</caption><thead><tr><th>Scenario</th><th>PJM total</th><th>PJM change</th><th>MISO total</th><th>MISO change</th></tr></thead><tbody><tr><th>Baseline: inflexible load</th><td>$48,336,105</td><td>$0</td><td>$47,247,882</td><td>$0</td></tr><tr><th>Gas price -30%</th><td>$44,589,628</td><td>$-3,746,477</td><td>$43,501,405</td><td>$-3,746,477</td></tr><tr><th>Gas price +30%</th><td>$52,082,582</td><td>$3,746,477</td><td>$50,994,359</td><td>$3,746,477</td></tr><tr><th>Capacity price -50%</th><td>$45,598,605</td><td>$-2,737,500</td><td>$44,510,382</td><td>$-2,737,500</td></tr><tr><th>Capacity price +50%</th><td>$51,073,605</td><td>$2,737,500</td><td>$49,985,382</td><td>$2,737,500</td></tr><tr><th>Flexible: energy savings only</th><td>$48,287,992</td><td>$-48,112</td><td>$47,201,836</td><td>$-46,046</td></tr><tr><th>Flexible + assumed capacity benefit</th><td>$47,192,992</td><td>$-1,143,112</td><td>$46,106,836</td><td>$-1,141,046</td></tr><tr><th>Gas -30%, capacity -50%, flexible*</th><td>$41,257,423</td><td>$-7,078,682</td><td>$40,171,281</td><td>$-7,076,601</td></tr><tr><th>Gas +30%, capacity +50%, inflexible</th><td>$54,820,082</td><td>$6,483,977</td><td>$53,731,859</td><td>$6,483,977</td></tr></tbody></table></div></section><section class="offer" id="offer-2" hidden><h2>Block plus index</h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 475" role="img" aria-label="2025 annual contract cost sensitivity tornado chart" font-family="Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="30" font-size="23" font-weight="700" fill="#172b3a">2025 annual cost sensitivity: PJM and MISO</text>
+<text x="30" y="54" font-size="14" fill="#526674">One input at a time; change from inflexible baseline. Contract energy rates remain locked.</text>
+<rect x="30" y="69" width="15" height="10" fill="#0072B2"/><text x="51" y="79" font-size="12">Lower-cost endpoint</text>
+<rect x="220" y="69" width="15" height="10" fill="#B26500"/><text x="241" y="79" font-size="12">Higher-cost endpoint / baseline</text>
+<text x="30" y="110" font-size="17" font-weight="700" fill="#172b3a">PJM | Block plus index</text>
+<text x="30" y="131" font-size="12" fill="#526674">Baseline $48.336 million/year</text>
+<text x="30" y="175" font-size="13" fill="#243b49">Capacity price -/+50%</text>
+<rect x="319.73" y="161" width="140.27" height="18" fill="#0072B2"><title>Capacity price -/+50%: $-2,737,500.00/year</title></rect>
+<rect x="460.00" y="161" width="140.27" height="18" fill="#B26500"><title>Capacity price -/+50%: $2,737,500.00/year</title></rect>
+<text x="675" y="191" text-anchor="end" font-size="11" fill="#526674">$-2.737m to $+2.737m</text>
+<text x="30" y="217" font-size="13" fill="#243b49">Gas price -/+30%</text>
+<rect x="417.34" y="203" width="42.66" height="18" fill="#0072B2"><title>Gas price -/+30%: $-832,550.40/year</title></rect>
+<rect x="460.00" y="203" width="42.66" height="18" fill="#B26500"><title>Gas price -/+30%: $832,550.40/year</title></rect>
+<text x="675" y="233" text-anchor="end" font-size="11" fill="#526674">$-0.833m to $+0.833m</text>
+<text x="30" y="259" font-size="13" fill="#243b49">Flexible + capacity*</text>
+<rect x="401.43" y="245" width="58.57" height="18" fill="#0072B2"><title>Flexible + capacity*: $-1,143,082.47/year</title></rect>
+<text x="675" y="275" text-anchor="end" font-size="11" fill="#526674">$-1.143m to $+0.000m</text>
+<text x="30" y="301" font-size="13" fill="#243b49">Flexible: energy only</text>
+<rect x="457.54" y="287" width="2.46" height="18" fill="#0072B2"><title>Flexible: energy only: $-48,082.47/year</title></rect>
+<text x="675" y="317" text-anchor="end" font-size="11" fill="#526674">$-0.048m to $+0.000m</text>
+<line x1="460.0" y1="152" x2="460.0" y2="336" stroke="#687e8c"/>
+<text x="245.0" y="358" text-anchor="middle" font-size="11" fill="#526674">-4.2</text>
+<text x="352.5" y="358" text-anchor="middle" font-size="11" fill="#526674">-2.1</text>
+<text x="460.0" y="358" text-anchor="middle" font-size="11" fill="#526674">+0.0</text>
+<text x="567.5" y="358" text-anchor="middle" font-size="11" fill="#526674">+2.1</text>
+<text x="675.0" y="358" text-anchor="middle" font-size="11" fill="#526674">+4.2</text>
+<text x="460.0" y="382" text-anchor="middle" font-size="12" fill="#243b49">Change in annual cost (USD millions)</text>
+<text x="725" y="110" font-size="17" font-weight="700" fill="#172b3a">MISO | Block plus index</text>
+<text x="725" y="131" font-size="12" fill="#526674">Baseline $47.248 million/year</text>
+<text x="725" y="175" font-size="13" fill="#243b49">Capacity price -/+50%</text>
+<rect x="1014.73" y="161" width="140.27" height="18" fill="#0072B2"><title>Capacity price -/+50%: $-2,737,500.00/year</title></rect>
+<rect x="1155.00" y="161" width="140.27" height="18" fill="#B26500"><title>Capacity price -/+50%: $2,737,500.00/year</title></rect>
+<text x="1370" y="191" text-anchor="end" font-size="11" fill="#526674">$-2.737m to $+2.737m</text>
+<text x="725" y="217" font-size="13" fill="#243b49">Gas price -/+30%</text>
+<rect x="1112.34" y="203" width="42.66" height="18" fill="#0072B2"><title>Gas price -/+30%: $-832,550.40/year</title></rect>
+<rect x="1155.00" y="203" width="42.66" height="18" fill="#B26500"><title>Gas price -/+30%: $832,550.40/year</title></rect>
+<text x="1370" y="233" text-anchor="end" font-size="11" fill="#526674">$-0.833m to $+0.833m</text>
+<text x="725" y="259" font-size="13" fill="#243b49">Flexible + capacity*</text>
+<rect x="1096.54" y="245" width="58.46" height="18" fill="#0072B2"><title>Flexible + capacity*: $-1,141,025.82/year</title></rect>
+<text x="1370" y="275" text-anchor="end" font-size="11" fill="#526674">$-1.141m to $+0.000m</text>
+<text x="725" y="301" font-size="13" fill="#243b49">Flexible: energy only</text>
+<rect x="1152.64" y="287" width="2.36" height="18" fill="#0072B2"><title>Flexible: energy only: $-46,025.82/year</title></rect>
+<text x="1370" y="317" text-anchor="end" font-size="11" fill="#526674">$-0.046m to $+0.000m</text>
+<line x1="1155.0" y1="152" x2="1155.0" y2="336" stroke="#687e8c"/>
+<text x="940.0" y="358" text-anchor="middle" font-size="11" fill="#526674">-4.2</text>
+<text x="1047.5" y="358" text-anchor="middle" font-size="11" fill="#526674">-2.1</text>
+<text x="1155.0" y="358" text-anchor="middle" font-size="11" fill="#526674">+0.0</text>
+<text x="1262.5" y="358" text-anchor="middle" font-size="11" fill="#526674">+2.1</text>
+<text x="1370.0" y="358" text-anchor="middle" font-size="11" fill="#526674">+4.2</text>
+<text x="1155.0" y="382" text-anchor="middle" font-size="12" fill="#243b49">Change in annual cost (USD millions)</text>
+<text x="30" y="442" font-size="12" fill="#526674">*Capacity benefit is a hypothetical 20% allocation reduction; not a verified tariff entitlement.</text>
+<text x="30" y="461" font-size="12" fill="#526674">Sources: 2025 PJM/MISO hourly LMPs, EIA-930 load; gas linkage and non-energy charges are modeling assumptions.</text>
+</svg><div class="scroll"><table><caption>2025 annual customer contract costs (USD); changes versus the same contract’s baseline</caption><thead><tr><th>Scenario</th><th>PJM total</th><th>PJM change</th><th>MISO total</th><th>MISO change</th></tr></thead><tbody><tr><th>Baseline: inflexible load</th><td>$48,336,105</td><td>$0</td><td>$47,247,882</td><td>$0</td></tr><tr><th>Gas price -30%</th><td>$47,503,554</td><td>$-832,550</td><td>$46,415,332</td><td>$-832,550</td></tr><tr><th>Gas price +30%</th><td>$49,168,655</td><td>$832,550</td><td>$48,080,433</td><td>$832,550</td></tr><tr><th>Capacity price -50%</th><td>$45,598,605</td><td>$-2,737,500</td><td>$44,510,382</td><td>$-2,737,500</td></tr><tr><th>Capacity price +50%</th><td>$51,073,605</td><td>$2,737,500</td><td>$49,985,382</td><td>$2,737,500</td></tr><tr><th>Flexible: energy savings only</th><td>$48,288,022</td><td>$-48,082</td><td>$47,201,856</td><td>$-46,026</td></tr><tr><th>Flexible + assumed capacity benefit</th><td>$47,193,022</td><td>$-1,143,082</td><td>$46,106,856</td><td>$-1,141,026</td></tr><tr><th>Gas -30%, capacity -50%, flexible*</th><td>$44,171,380</td><td>$-4,164,725</td><td>$43,085,228</td><td>$-4,162,654</td></tr><tr><th>Gas +30%, capacity +50%, inflexible</th><td>$51,906,155</td><td>$3,570,050</td><td>$50,817,933</td><td>$3,570,050</td></tr></tbody></table></div></section>
+<details open><summary><strong>Assumptions and interpretation</strong></summary><ul>
+<li><strong>Gas linkage:</strong> 2025 Henry Hub reference $3.52/MMBtu; assumed heat rate 7.5 MMBtu/MWh and response factor 0.60. Change in LMP = gas-price change × 7.5 × 0.60. Thus ±30% gas produces an additive ±$4.752/MWh power-price stress, not ±30% LMP. This is an uncalibrated stress model, not a dispatch simulation.</li>
+<li><strong>Locked contracts:</strong> fixed and block benchmark rates stay at their baseline values. Gas shocks affect floating purchases and any block surplus resale. No extra supplier margin is added on top of the existing adder.</li>
+<li><strong>Capacity:</strong> assumed $200/MW-day becomes $100 or $300. Allocation stays 75 MW except in explicitly labeled capacity-benefit cases. Transmission remains unchanged.</li>
+<li><strong>Flexibility:</strong> reduce customer load 20% in each market’s ten highest available EIA system-demand hours, selected retrospectively. No rebound, lost-workload cost, implementation cost, or penalties are included. These are not tariff-specific coincident billing peaks. MISO and PJM capacity-allocation rules differ.</li>
+<li><strong>Load-data quality:</strong> 47 EIA-filled observations and 1 missing observation across both market-years; 6 selected peak events use EIA-filled values. Peaks are ranked from available data; missing hours are not fabricated.</li>
+<li><strong>Block contract:</strong> 70 MW remains committed. Any surplus is resold at shocked wholesale LMP, without an adder credit. This assumes resale is permitted and imposes no fee.</li>
+<li><strong>Retrospective rates:</strong> baseline fixed/block rates use the same year's average prices; annual baseline totals tie by construction. This study compares sensitivities, not achievable procurement savings.</li>
+<li><strong>Tornado:</strong> one input at a time, common axis scale. Combined cases in the table are deterministic stresses, not probability bounds.</li></ul></details>
+<p class="small">Source period: January–December 2025. <a href="https://www.eia.gov/todayinenergy/detail.php?id=66984">EIA Henry Hub annual reference</a> · <a href="https://www.eia.gov/electricity/gridmonitor/dashboard/electric_overview/US48/US48">EIA-930 demand</a> · <a href="https://www.pjm.com/markets-and-operations/etools/data-miner-2">PJM</a> · <a href="https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/">MISO</a>. Input provenance: data/system_load_2025_sources.json. Event details: energy_sensitivity_peak_hours.csv.</p></main>
+<script>const s=document.getElementById('offer');function show(){document.querySelectorAll('.offer').forEach(e=>e.hidden=e.id!==s.value)}s.addEventListener('change',show);show();</script></html>

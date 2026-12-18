@@ -1,0 +1,39 @@
+{
+  "period": [
+    "2025-01-01",
+    "2025-12-31"
+  ],
+  "gas_reference_usd_per_mmbtu": 3.52,
+  "gas_reference_source": "https://www.eia.gov/todayinenergy/detail.php?id=66984",
+  "assumed_heat_rate_mmbtu_per_mwh": 7.5,
+  "assumed_response_factor": 0.6,
+  "peak_hours": 10,
+  "curtailment_fraction": 0.2,
+  "capacity_allocation_benefit_is_hypothetical": true,
+  "system_load_quality": {
+    "PJM": {
+      "reported": 8735,
+      "EIA adjusted/imputed": 24,
+      "missing": 1
+    },
+    "MISO": {
+      "reported": 8737,
+      "EIA adjusted/imputed": 23
+    }
+  },
+  "capacity_benefit_timing": "Annualized prospective benefit, not retroactive 2025 billing savings",
+  "rates_held_constant": {
+    "PJM": {
+      "fixed": 50.7442982750126,
+      "block": 50.13049513538813,
+      "adder": 5.0
+    },
+    "MISO": {
+      "fixed": 49.36400583460171,
+      "block": 48.73026141552512,
+      "adder": 5.0
+    }
+  },
+  "curtailment_cost_usd_per_mwh": 0,
+  "rebound": false
+}

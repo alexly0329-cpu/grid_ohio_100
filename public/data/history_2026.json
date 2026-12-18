@@ -1,0 +1,456 @@
+{
+ "created": "2026-12-18",
+ "through_load": "2026-12-14",
+ "aep_load_ytd_avg_mw": {
+  "2021": 14566,
+  "2022": 14586,
+  "2023": 14298,
+  "2024": 14918,
+  "2025": 16035,
+  "2026": 17245
+ },
+ "aep_year_effect_mw_vs_2021": {
+  "2021": 0,
+  "2022": 78,
+  "2023": 143,
+  "2024": 435,
+  "2025": 1418,
+  "2026": 2727
+ },
+ "degree_days": {
+  "2025": {
+   "hdd": 5188,
+   "cdd": 1194,
+   "normal_hdd": 5014,
+   "normal_cdd": 920,
+   "through": "2025-12-31"
+  },
+  "2026": {
+   "hdd": 4037,
+   "cdd": 1231,
+   "normal_hdd": 4416,
+   "normal_cdd": 920,
+   "through": "2026-12-12"
+  }
+ },
+ "aep_peak_2026": {
+  "mw": 25122,
+  "when": "Sep 2, HE 18"
+ },
+ "backtest_miso_2026": {
+  "period": [
+   "2026-01-01",
+   "2026-12-16"
+  ],
+  "days": 350,
+  "mwh": 756000.0,
+  "budget_rate": 49.364,
+  "block_rate": 48.7303,
+  "strategies": {
+   "Index plus adder": {
+    "cost_usd": 44851234,
+    "rate_usd_mwh": 59.33,
+    "vs_budget_usd": 7532046,
+    "monthly_rate": [
+     115.56,
+     56.8,
+     44.18,
+     45.05,
+     39.16,
+     51.13,
+     80.99,
+     52.43,
+     66.83,
+     63.32,
+     44.48,
+     42.78
+    ],
+    "monthly_rate_sd": 20.72,
+    "worst_month": "Jan",
+    "worst_month_rate": 115.56,
+    "gas30_stress_usd": 3592512,
+    "price_exposed_pct": 100.0
+   },
+   "70 MW block plus index": {
+    "cost_usd": 39263768,
+    "rate_usd_mwh": 51.94,
+    "vs_budget_usd": 1944580,
+    "monthly_rate": [
+     64.17,
+     50.72,
+     47.99,
+     48.4,
+     47.07,
+     50.23,
+     58.22,
+     50.4,
+     54.3,
+     53.42,
+     48.21,
+     47.71
+    ],
+    "monthly_rate_sd": 4.89,
+    "worst_month": "Jan",
+    "worst_month_rate": 64.17,
+    "gas30_stress_usd": 798336,
+    "price_exposed_pct": 22.2
+   },
+   "Fixed price": {
+    "cost_usd": 37319188,
+    "rate_usd_mwh": 49.36,
+    "vs_budget_usd": 0,
+    "monthly_rate": [
+     49.36,
+     49.36,
+     49.36,
+     49.36,
+     49.36,
+     49.36,
+     49.36,
+     49.36,
+     49.36,
+     49.36,
+     49.36,
+     49.36
+    ],
+    "monthly_rate_sd": 0.0,
+    "worst_month": "Jan",
+    "worst_month_rate": 49.36,
+    "gas30_stress_usd": 0,
+    "price_exposed_pct": 0.0
+   }
+  },
+  "block_sweep": [
+   {
+    "block_mw": 0,
+    "cost_usd": 44851234,
+    "monthly_rate_sd": 20.72
+   },
+   {
+    "block_mw": 10,
+    "cost_usd": 44053025,
+    "monthly_rate_sd": 18.45
+   },
+   {
+    "block_mw": 20,
+    "cost_usd": 43254815,
+    "monthly_rate_sd": 16.19
+   },
+   {
+    "block_mw": 30,
+    "cost_usd": 42456606,
+    "monthly_rate_sd": 13.92
+   },
+   {
+    "block_mw": 40,
+    "cost_usd": 41658396,
+    "monthly_rate_sd": 11.66
+   },
+   {
+    "block_mw": 50,
+    "cost_usd": 40860187,
+    "monthly_rate_sd": 9.4
+   },
+   {
+    "block_mw": 60,
+    "cost_usd": 40061978,
+    "monthly_rate_sd": 7.14
+   },
+   {
+    "block_mw": 70,
+    "cost_usd": 39263768,
+    "monthly_rate_sd": 4.89
+   },
+   {
+    "block_mw": 80,
+    "cost_usd": 38465559,
+    "monthly_rate_sd": 2.67
+   },
+   {
+    "block_mw": 90,
+    "cost_usd": 37807349,
+    "monthly_rate_sd": 0.8
+   },
+   {
+    "block_mw": 100,
+    "cost_usd": 37289140,
+    "monthly_rate_sd": 2.11
+   }
+  ],
+  "miso_2026_monthly_price": [
+   110.56,
+   51.8,
+   39.18,
+   40.05,
+   34.16,
+   46.13,
+   75.99,
+   47.43,
+   61.83,
+   58.32,
+   39.48,
+   37.78
+  ],
+  "miso_2026_weighted_price": 54.33,
+  "miso_2026_max_hour": 1071.29,
+  "miso_2026_max_when": "Oct 13, HE 19"
+ },
+ "backtest_pjm_2026": {
+  "period": [
+   "2026-01-01",
+   "2026-12-16"
+  ],
+  "days": 350,
+  "mwh": 756000.0,
+  "budget_rate": 50.744,
+  "block_rate": 50.1305,
+  "strategies": {
+   "Index plus adder": {
+    "cost_usd": 47453004,
+    "rate_usd_mwh": 62.77,
+    "vs_budget_usd": 9090314,
+    "monthly_rate": [
+     110.07,
+     67.91,
+     49.19,
+     51.24,
+     45.52,
+     51.61,
+     80.3,
+     52.18,
+     70.18,
+     70.75,
+     50.98,
+     43.67
+    ],
+    "monthly_rate_sd": 18.34,
+    "worst_month": "Jan",
+    "worst_month_rate": 110.07,
+    "gas30_stress_usd": 3592512,
+    "price_exposed_pct": 100.0
+   },
+   "70 MW block plus index": {
+    "cost_usd": 40694024,
+    "rate_usd_mwh": 53.83,
+    "vs_budget_usd": 2331334,
+    "monthly_rate": [
+     63.81,
+     54.16,
+     50.24,
+     51.03,
+     49.78,
+     51.5,
+     59.18,
+     51.46,
+     56.21,
+     56.31,
+     50.79,
+     48.92
+    ],
+    "monthly_rate_sd": 4.29,
+    "worst_month": "Jan",
+    "worst_month_rate": 63.81,
+    "gas30_stress_usd": 798336,
+    "price_exposed_pct": 22.2
+   },
+   "Fixed price": {
+    "cost_usd": 38362689,
+    "rate_usd_mwh": 50.74,
+    "vs_budget_usd": 0,
+    "monthly_rate": [
+     50.74,
+     50.74,
+     50.74,
+     50.74,
+     50.74,
+     50.74,
+     50.74,
+     50.74,
+     50.74,
+     50.74,
+     50.74,
+     50.74
+    ],
+    "monthly_rate_sd": 0.0,
+    "worst_month": "Jan",
+    "worst_month_rate": 50.74,
+    "gas30_stress_usd": 0,
+    "price_exposed_pct": 0.0
+   }
+  },
+  "block_sweep": [
+   {
+    "block_mw": 0,
+    "cost_usd": 47453004,
+    "monthly_rate_sd": 18.34
+   },
+   {
+    "block_mw": 10,
+    "cost_usd": 46487435,
+    "monthly_rate_sd": 16.33
+   },
+   {
+    "block_mw": 20,
+    "cost_usd": 45521867,
+    "monthly_rate_sd": 14.31
+   },
+   {
+    "block_mw": 30,
+    "cost_usd": 44556298,
+    "monthly_rate_sd": 12.3
+   },
+   {
+    "block_mw": 40,
+    "cost_usd": 43590729,
+    "monthly_rate_sd": 10.29
+   },
+   {
+    "block_mw": 50,
+    "cost_usd": 42625161,
+    "monthly_rate_sd": 8.28
+   },
+   {
+    "block_mw": 60,
+    "cost_usd": 41659592,
+    "monthly_rate_sd": 6.28
+   },
+   {
+    "block_mw": 70,
+    "cost_usd": 40694024,
+    "monthly_rate_sd": 4.29
+   },
+   {
+    "block_mw": 80,
+    "cost_usd": 39728455,
+    "monthly_rate_sd": 2.34
+   },
+   {
+    "block_mw": 90,
+    "cost_usd": 38902886,
+    "monthly_rate_sd": 0.84
+   },
+   {
+    "block_mw": 100,
+    "cost_usd": 38217318,
+    "monthly_rate_sd": 2.01
+   }
+  ],
+  "pjm_2026_monthly_price": [
+   105.07,
+   62.91,
+   44.19,
+   46.24,
+   40.52,
+   46.61,
+   75.3,
+   47.18,
+   65.18,
+   65.75,
+   45.98,
+   38.67
+  ],
+  "pjm_2026_weighted_price": 57.77,
+  "pjm_2026_max_hour": 1243.6,
+  "pjm_2026_max_when": "Oct 14, HE 19",
+  "source": "PJM day-ahead hourly LMP, AEP-DAYTON HUB (pnode 34497127), from PJM Data Miner 2 via the EnergyOnline mirror (LCG Consulting), retrieved 2026-12-18; 2025 months match research/data/pjm_prices.csv"
+ },
+ "in_sample_2025": {
+  "PJM": {
+   "monthly_price": [
+    56.62,
+    47.16,
+    40.55,
+    46.06,
+    33.13,
+    44.96,
+    55.85,
+    37.0,
+    40.59,
+    49.48,
+    47.84,
+    49.71
+   ],
+   "Fixed price": {
+    "monthly_rate_sd": 0.0,
+    "worst_month": "Feb",
+    "worst_month_rate": 50.74
+   },
+   "Index plus adder": {
+    "monthly_rate_sd": 6.75,
+    "worst_month": "Jan",
+    "worst_month_rate": 61.62
+   },
+   "Block plus index": {
+    "monthly_rate_sd": 1.57,
+    "worst_month": "Jul",
+    "worst_month_rate": 53.67
+   }
+  },
+  "MISO": {
+   "monthly_price": [
+    50.5,
+    47.67,
+    37.24,
+    38.36,
+    35.18,
+    46.72,
+    60.44,
+    42.52,
+    41.04,
+    41.6,
+    42.48,
+    48.66
+   ],
+   "Fixed price": {
+    "monthly_rate_sd": 0.0,
+    "worst_month": "Mar",
+    "worst_month_rate": 49.36
+   },
+   "Index plus adder": {
+    "monthly_rate_sd": 6.63,
+    "worst_month": "Jul",
+    "worst_month_rate": 65.44
+   },
+   "Block plus index": {
+    "monthly_rate_sd": 1.67,
+    "worst_month": "Jul",
+    "worst_month_rate": 53.71
+   }
+  }
+ },
+ "weighted_price_2025": {
+  "PJM": 45.74,
+  "MISO": 44.36
+ },
+ "forward": {
+  "henry_hub_usd_mmbtu": {
+   "2025": 3.53,
+   "2026": 3.42,
+   "2027": 2.91,
+   "source": "EIA Short-Term Energy Outlook, released 2026-12-08: https://www.eia.gov/outlooks/steo/report/natgas.php"
+  },
+  "pjm_capacity_usd_mw_day": {
+   "2027/2028": 333.44,
+   "2028/2029": 325.0,
+   "source": "PJM Base Residual Auction results, 2025-12-17 and 2026-07-14: https://insidelines.pjm.com/pjm-capacity-auction-procures-138318-mw-of-generation-resources-as-work-continues-to-address-growing-electricity-demand/"
+  },
+  "model_capacity_usd_mw_day": 200.0,
+  "capacity_mw": 75.0,
+  "heat_rate": 7.5,
+  "gas_response": 0.6,
+  "annual_mwh": 788400.0,
+  "block_mw": 70.0
+ },
+ "validation_2025": {
+  "published": {
+   "weather_effect_pct": 2.2,
+   "r2": 0.9437,
+   "holdout_mape_pct": 3.02
+  },
+  "rebuild": {
+   "weather_effect_pct": 2.3,
+   "r2": 0.943,
+   "holdout_mape_pct": 2.86
+  }
+ }
+}

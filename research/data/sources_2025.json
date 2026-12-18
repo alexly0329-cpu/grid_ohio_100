@@ -1,0 +1,22 @@
+{
+  "period": [
+    "2025-01-01",
+    "2025-12-31"
+  ],
+  "retrieved": "2026-10-26",
+  "matched_hours_per_market": 8760,
+  "pjm": {
+    "source": "https://dataminer2.pjm.com/feed/da_hrl_lmps",
+    "pnode_id": "34497127",
+    "hub": "AEP-DAYTON HUB",
+    "original_rows": 8761,
+    "excluded_endpoint": "2026-01-01 00:00 EPT",
+    "original_sha256": "24f724c4d20128930a2aec6e3c5a25065c091d9a3b18ba394f61554d39f6d254"
+  },
+  "miso": {
+    "hub": "INDIANA.HUB",
+    "reports": 365,
+    "details": "miso_2025_sources.json"
+  },
+  "assumptions": "Same-period historical rates plus assumed adder; non-energy rates fictional."
+}

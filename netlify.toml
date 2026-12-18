@@ -1,0 +1,4 @@
+# Static site: no build step. Netlify serves the public/ folder.
+[build]
+  publish = "public"
+  command = ""

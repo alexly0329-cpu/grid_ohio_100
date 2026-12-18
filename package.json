@@ -1,0 +1,11 @@
+{
+  "name": "grid-ohio",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1 --directory public",
+    "deploy:netlify": "npx -y netlify-cli deploy --prod",
+    "deploy:cloudflare": "npx -y wrangler deploy"
+  }
+}

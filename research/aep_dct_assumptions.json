@@ -1,0 +1,39 @@
+{
+  "verified_on": "2026-10-27",
+  "snapshot": "2025 original DCT, not current rates",
+  "original_tariff_url": "https://dam.assets.ohio.gov/image/upload/puco.ohio.gov/empliibrary/files/docketing/tariffs/Electric/Ohio%20Power%20dba%20AEP%20Ohio/PUCO%2021.pdf",
+  "sheets": "223-1 through 223-7; PDF pages 116-122 in saved PUCO21 file",
+  "summary_url": "https://www.aepohio.com/company/about/rates/data-center-tariff/",
+  "contracted_load_source": "https://www.aepohio.com/company/news/view?releaseID=10753",
+  "contracted_load_as_of": "2026-02-12",
+  "contracted_mw_total": 17861,
+  "contracted_mw_pre_tariff": 12219,
+  "contracted_mw_under_dct": 5642,
+  "current_rate_warning": "October 2026 tariff contains revised rates and provisions; this is a historical policy case study.",
+  "service_voltage_assumed": "primary",
+  "historical_rates": {
+    "primary": {
+      "distribution_usd_per_kw_month": 6.33,
+      "customer_usd_per_month": 138.5
+    },
+    "secondary": {
+      "distribution_usd_per_kw_month": 7.01,
+      "customer_usd_per_month": 9.4
+    },
+    "transmission": {
+      "distribution_usd_per_kw_month": 0.0,
+      "customer_usd_per_month": 3600.0
+    }
+  },
+  "excluded": "Applicable riders (including BTCR), reactive charges, taxes, site investment/CIAC, losses, and rate changes. Hourly peaks proxy 30-minute demand. No affiliate allocation.",
+  "ratchet_example": "Previous 100 MW operating/billing peak; 50 MW thereafter: 85 MW for 11 months, 82.5 MW in month 12, absent a new peak.",
+  "ramp_rule": "Original sheet 223-3: 85% of agreed Load Ramp Contract Capacity; sliding formula applies after ramp.",
+  "financial_commitments": {
+    "modeled_term_years": 12,
+    "earliest_exit_after_completed_year": 9,
+    "distribution_customer_minimums_full_term_usd": 68554854.0,
+    "partial_collateral_if_credit_exception_not_met_usd": 34277427.0,
+    "partial_36_month_exit_component_usd": 18979161.0,
+    "scope": "Distribution/customer components only. Riders omitted; not the full legal obligation."
+  }
+}

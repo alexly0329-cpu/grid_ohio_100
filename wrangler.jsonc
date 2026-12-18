@@ -1,0 +1,8 @@
+// Cloudflare Workers static assets: serves the public/ folder, no Worker code.
+{
+  "name": "gridohio100",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}

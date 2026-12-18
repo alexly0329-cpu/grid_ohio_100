@@ -1,0 +1,1466 @@
+{
+  "retrieved": "2026-10-26",
+  "hub": "INDIANA.HUB",
+  "reports": [
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250101_da_expost_lmp.csv",
+      "sha256": "a4470ba0c06cd2eafdab73dc6dd38d66de3c73595919ba58897c75136b57df0b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250102_da_expost_lmp.csv",
+      "sha256": "34706d2533770c1ada652cb5465b10e9040a9baab81dd388f46341305a94c709"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250103_da_expost_lmp.csv",
+      "sha256": "df9e1ce6caf4a6cd2d02b8efeef4251a8873b02599187adfbfcf9b9ed62258d7"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250104_da_expost_lmp.csv",
+      "sha256": "683bc84dd71f2c6e809b70a40593c03de10b87517c94712691e5a9f0b53dadc3"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250105_da_expost_lmp.csv",
+      "sha256": "f6037d7a34b2322aa7f505763da11b9d732373dcf53afb162122898057d7c0eb"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250106_da_expost_lmp.csv",
+      "sha256": "843f47d75ad8d056160222b13acf978113f6c80b95e4986693b93a7b5c6f984b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250107_da_expost_lmp.csv",
+      "sha256": "d434dbc7272531c56ae79105c98d868780158a825bd2006202970aa10f0625b6"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250108_da_expost_lmp.csv",
+      "sha256": "2f6849ba0375787538d88ec7e5ec5e41ce2f6944cb02309c517a8ad2c0a8f148"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250109_da_expost_lmp.csv",
+      "sha256": "856d91abf95568411ce8d10d79047d3211b1a0c4e8bf53ba7d3c3adc8d06ad7e"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250110_da_expost_lmp.csv",
+      "sha256": "d101620aebf5e6bab759995c1d4ba615aba4f0ea34ad6b50dc2a4b259ec0dd9a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250111_da_expost_lmp.csv",
+      "sha256": "c24cdea2566e1bb2cdd5c8053cb481745016847ed65fcc61515d219471a061a2"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250112_da_expost_lmp.csv",
+      "sha256": "b381a99eea8772900be2d610b48fbacc9c389b329bbad65d3c119b3f7a2f5941"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250113_da_expost_lmp.csv",
+      "sha256": "dca4e10ec49647da7066b6b67b20cda99d0e55fe2faffff30c217eaf055de152"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250114_da_expost_lmp.csv",
+      "sha256": "9867f93be974440f0383d73a0a67322442866882ee2b66da67dac67220b5edf4"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250115_da_expost_lmp.csv",
+      "sha256": "11d9fdfb6bf12f45184bc2dd34eb4743c4ff51a432cc37ffe3a3d9faf030b830"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250116_da_expost_lmp.csv",
+      "sha256": "d07fced16b8baef03a5d590339cea1aaa09b13c022c87c4cb16c4efb8a4e1d47"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250117_da_expost_lmp.csv",
+      "sha256": "ffcafbdd0a8ec8d22532bd4940063920528617fa3601f40dbb31ac1073518b5e"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250118_da_expost_lmp.csv",
+      "sha256": "506b770c384f6eeb7bbd770de0213c6566a3d70a966ab907c597a6370a699ffd"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250119_da_expost_lmp.csv",
+      "sha256": "7a723520f2a276037e2fed70815d8bd55c0686fa6b3559afc4019b6c1e00db7f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250120_da_expost_lmp.csv",
+      "sha256": "44dbb2bbc9bbeea2cd31ea64159ec28624be80e296ea17aa2accf1f56b278643"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250121_da_expost_lmp.csv",
+      "sha256": "1f71f50d4c7b332617223dd3e81ca15be5b4c65b1996ef413517c1a83ce2a38a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250122_da_expost_lmp.csv",
+      "sha256": "944b4d69657ab363579c1aceca60baf6c770f27cd73fbe6f1f8357eec103b5ba"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250123_da_expost_lmp.csv",
+      "sha256": "b42864bbe2eaf3cc8727c4dcd18225f50fd1191eb319664e911b90d5887fe26c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250124_da_expost_lmp.csv",
+      "sha256": "d8c0fb9d44d8486a3470a26e698da88482d8e45e720acbe8cde061a53fa1086c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250125_da_expost_lmp.csv",
+      "sha256": "cdfd172fa901c8c7cd975e7f3a136b4fe7b203e55f194098c93ae868eb0db08c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250126_da_expost_lmp.csv",
+      "sha256": "ab4a68631362ef251dc3133463bd61338ed93c6e788f4d65453defcfd86123af"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250127_da_expost_lmp.csv",
+      "sha256": "d75be6c123ca93f44ae5f36ab8d8ed2a7690040d7da9d42f5c17250fe6559823"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250128_da_expost_lmp.csv",
+      "sha256": "d51d83b3924a199df8d7bff2140d7b3f5bc0ccc8e4291c7d8782ec423a2c6acb"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250129_da_expost_lmp.csv",
+      "sha256": "d35aee171a41368b5291f97a6e03d5933d6665c17f693690127cd437cb5b9dad"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250130_da_expost_lmp.csv",
+      "sha256": "31ca234b464bdc81bc9afda0390952adb3459b858c1eb9ebc44681a5210c3807"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250131_da_expost_lmp.csv",
+      "sha256": "87301ccd45478d3e4896e7c9babf4428d27f2f32a44c203e61538b0e65241889"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250201_da_expost_lmp.csv",
+      "sha256": "926aa29a7dd37e819ff21c7dce85602c0cae62fb92a36bf56a368a597dc0c32b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250202_da_expost_lmp.csv",
+      "sha256": "0a352dbe12ab93c4eedd8c51e8f47844a515828c129e1c719dc78a499630aadd"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250203_da_expost_lmp.csv",
+      "sha256": "7363e60604af05b0277cc3dbef6805cb1ea0fd4f7c1f0cca39f925fb288aaaee"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250204_da_expost_lmp.csv",
+      "sha256": "aa7fb14761e76f331d1035f3b99f6c0244d6fbfd4851649365cce07d762b192a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250205_da_expost_lmp.csv",
+      "sha256": "a36d6d44d2dd2c83fb4ab20a926e5110ff762c30bcf6c76e79393f35b3fd4319"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250206_da_expost_lmp.csv",
+      "sha256": "f3d03a091866fd083c70ec21a9a900b3c3726695d42dc911d893d881b3582c27"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250207_da_expost_lmp.csv",
+      "sha256": "e82caf13baef3adbdaf8de33f0cf7c2512c98cf6239b09855fca7c241dcbea41"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250208_da_expost_lmp.csv",
+      "sha256": "e5ac865c4828504806cf6b76fbde1f09de17aab804714661577622408a79c88b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250209_da_expost_lmp.csv",
+      "sha256": "c16ca83435e34eeb1529e1b14fbec636d72b5c3688c94ee8ce5b374ae3bc48da"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250210_da_expost_lmp.csv",
+      "sha256": "18bc8c1142b307031bef12ee3ac02a038b61b18d7d23b10e241ffb3b7ad94463"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250211_da_expost_lmp.csv",
+      "sha256": "466d4c34dc7a4d1202d2120296fa0a24cb939b07a4ee975dd983f7a40ed4ea2b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250212_da_expost_lmp.csv",
+      "sha256": "56ffd85427234479387405e94535af5c3a4013c15ac9cd1588ecb208c648ff6f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250213_da_expost_lmp.csv",
+      "sha256": "5787125925c573b09e3673422093ad133b21f688f1cb4f846f1bc8a1c6c7870b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250214_da_expost_lmp.csv",
+      "sha256": "d69bb37af4d8dbbb114ce22501251dc9af41f8cc0e6e78a8de551f8f58990dd3"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250215_da_expost_lmp.csv",
+      "sha256": "4d75bd742bcf0441ec57c96d30e38886d0f259a67e5248e562de4c6efe6af47c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250216_da_expost_lmp.csv",
+      "sha256": "1fd545227aacdc3ff66886864fab3ebf0f429de603cf2a8513fa70dfb0f2221a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250217_da_expost_lmp.csv",
+      "sha256": "c4d8821ac605b2be1850f736724948407728bb0426eed3cb184d1f8f10eae029"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250218_da_expost_lmp.csv",
+      "sha256": "39468773305e63f68418f53da3e29a1e2dca301ae2bfdc9b0d6f71e0a3f17c6c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250219_da_expost_lmp.csv",
+      "sha256": "d80e4c2fe58894b90c6452ceda21aef4457ae2fc37964ede8dd8bca6ac5cc6fd"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250220_da_expost_lmp.csv",
+      "sha256": "3194f45742c11cf92aeaf309728a2fdbc4760380439f8278ad2c8aadb33d3662"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250221_da_expost_lmp.csv",
+      "sha256": "a25e9e4b875cdd7ea9f1c598fcb8e43c11ea77b1a3903ebd915125e2957a4755"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250222_da_expost_lmp.csv",
+      "sha256": "bd8ccf99e8372ed6ead702e5eea2e8dc42b0ce5c64c9be4237a299009011a5d6"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250223_da_expost_lmp.csv",
+      "sha256": "634f4c3d3d013184fec55eeee268457b9ae9c6295cc76edba04ee83e0595efb9"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250224_da_expost_lmp.csv",
+      "sha256": "a94007e796085b40cb4015a3f9ddadc54e3ecc423bfe2d8024982fb7d16fe599"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250225_da_expost_lmp.csv",
+      "sha256": "ba3eed3b955786b8be0f35a828ed2f28633ad0d3913d260a098826be8d1a341c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250226_da_expost_lmp.csv",
+      "sha256": "70ac2baae7ecd641942fa005bd2e523ab54d8ac1c34bc9ac0c6de924e0bf0a26"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250227_da_expost_lmp.csv",
+      "sha256": "851fcd9ac7a49ef485864be64794d0e0adc2f175a54b0486b039a03a175aab5a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250228_da_expost_lmp.csv",
+      "sha256": "50d2cbcc42550fb1dd9e396dd5b2d0912d79b08c7898e86292cdf8bd3f153945"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250301_da_expost_lmp.csv",
+      "sha256": "05ec2c84e11330bdd446ab18499822e219cd47611f6c908a0b3de2ab31b0a62a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250302_da_expost_lmp.csv",
+      "sha256": "53629d40c69eaa5698be7804ac2b4102b93814f91b453ca0f42136fbbd2add4d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250303_da_expost_lmp.csv",
+      "sha256": "6d5b409c2c3b04c46dca93f050aca7251487a96b6112eb077921b4bcd3f132d9"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250304_da_expost_lmp.csv",
+      "sha256": "88c23ddda150624b48f1e367d6c7c19b7cef34a8a3d9b3dbbc208673b39611da"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250305_da_expost_lmp.csv",
+      "sha256": "40952734700bfd15a0dd1e4a7e928c666ce073f523e929c22c7c3abe3dc1f468"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250306_da_expost_lmp.csv",
+      "sha256": "9453cdf7713b663c0d43119f9b853b144c92023db94d226cc1ec8d6247007e72"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250307_da_expost_lmp.csv",
+      "sha256": "d518938b7fa4dcde28feb4dc3ce504000d1aaf789602a2f568b83af5a00694b0"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250308_da_expost_lmp.csv",
+      "sha256": "d80ff01683982245c6099b248917d46e74c6bddd3bb4bd7da0dfe4b934cb295a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250309_da_expost_lmp.csv",
+      "sha256": "0dd73137d81e1f6b7f2a555fd44f912aa50a8dd8a936e86223584e656e715d19"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250310_da_expost_lmp.csv",
+      "sha256": "78e5c67082aa8362346cd4e01dfa71daa1d1442ac8619edce16114099334e9c9"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250311_da_expost_lmp.csv",
+      "sha256": "2c28b9e56fccff3187a2d3d968de8556051b3a4532eff0b07966d3a037b6803a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250312_da_expost_lmp.csv",
+      "sha256": "29abd89152448eeefc324205c5c337333a7143c93a515bf319a644de87043cb8"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250313_da_expost_lmp.csv",
+      "sha256": "4fa2268ce41ae2d3ccf1cb69e529452a6cf9a874b82df6607cd0b18a3d3cf0d2"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250314_da_expost_lmp.csv",
+      "sha256": "d2fb2e86bdafd3a552a767c83d6c38c3af63f70a71de95716702c7ffc52eee18"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250315_da_expost_lmp.csv",
+      "sha256": "eb948325856188d80317c1619f66cb4ab5b4707155b60ab21b5656e1a854e570"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250316_da_expost_lmp.csv",
+      "sha256": "c9e7bfe6c72fa7aff7a944f958bac930733ed14d7090560482b6bb246a750055"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250317_da_expost_lmp.csv",
+      "sha256": "30e500a950dcfd2428113c874ced31d663d69042a4972a56b80373cbf5e95803"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250318_da_expost_lmp.csv",
+      "sha256": "be50e2f1d96feb75aa3ab7625d1cb72739f2814d76e9291c7a69028499c59aa1"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250319_da_expost_lmp.csv",
+      "sha256": "938c05368c062682a523bd9498b9472aed15962134fa9cd5bac1b1f6bbba3625"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250320_da_expost_lmp.csv",
+      "sha256": "d4b99d08b8b26e23493ffb70bdfe6f72db929f86a72fafff9d72d017eddf2cd1"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250321_da_expost_lmp.csv",
+      "sha256": "28e1cd45089e6a4fe7f6f82c1b8e564f63f0e75ba972ce2de5b4703a7bb3873e"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250322_da_expost_lmp.csv",
+      "sha256": "60461af3cd62a56a2bfbb6ebfd1a8dc1b25a4ce5f2e2324bf03bae8110c66b6f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250323_da_expost_lmp.csv",
+      "sha256": "9fd59ad80eefaeff22d2202ac7ce64e482e93ba6933863eaccb0a1df89369b32"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250324_da_expost_lmp.csv",
+      "sha256": "9fd74636cdd87f1b290f55214db255734298af053aeece58fa4188e319cb5ac3"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250325_da_expost_lmp.csv",
+      "sha256": "f697ed6639353186c4a1b1ac7e7ce0bf1d0f55900be6c88106654ab6fc5d6011"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250326_da_expost_lmp.csv",
+      "sha256": "a741b8a48a29777fb1f0cfa8a9aab5d666b892b17497e9f84e1941e74380658c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250327_da_expost_lmp.csv",
+      "sha256": "c73b1396856821056285078a6cbb960b3087fbd194908eecbf547d5e3ba4e529"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250328_da_expost_lmp.csv",
+      "sha256": "2f2f91b82feb6df8814ef6a74794a154f94dc4c8990af8a48335e30f506d4a49"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250329_da_expost_lmp.csv",
+      "sha256": "43033e87993025aeaedb2d718aae5c9a239e57655a0e1309c5e30ac5b0e19485"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250330_da_expost_lmp.csv",
+      "sha256": "49a0bfcf07b85dfe25f44b19663fe393405b48209cfd743c97f4915f66026fc0"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250331_da_expost_lmp.csv",
+      "sha256": "aba43d70cc5480df2410a5b219169f343e78c570ecc2b14100a8d8194fafe217"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250401_da_expost_lmp.csv",
+      "sha256": "46ff0da7b7b3873775d3e01492b85ae829e217d65f89268bed03ba3de7109e4c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250402_da_expost_lmp.csv",
+      "sha256": "f0f8e0d1bd26a45ec2f9bb9128fd676b6840b2cbc09d99fd6ecc6354ceac6a80"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250403_da_expost_lmp.csv",
+      "sha256": "199181aa9652d24589fad526465f3e85887ff049ebade6b3c8945d8f72cad842"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250404_da_expost_lmp.csv",
+      "sha256": "31547237c7b2102cbf4425c7a5dda9553d6f1dd7eeb89777ce259b5c0e6f468a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250405_da_expost_lmp.csv",
+      "sha256": "e7cee52b231918cfea8aff4a5f7e6d675e9a4e01f2aa049dc83ffee62d15f22f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250406_da_expost_lmp.csv",
+      "sha256": "c15e3e5a543e754f1237ec8b95a1a3bd5073777e61a99944b70f9ae087174b96"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250407_da_expost_lmp.csv",
+      "sha256": "0edf1d7bc03532a477067c416cdeb1ffdf7f8077ed3483e6df7ee2fabe815ce3"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250408_da_expost_lmp.csv",
+      "sha256": "ad662ee5b895740361a75c0a5cdcd8aba2dbcab8750e488f1156715b812e1eb5"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250409_da_expost_lmp.csv",
+      "sha256": "730a1c89ccd1000c40eb62c51c101b7db6f515c2e35f7929d3e09382d357bd41"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250410_da_expost_lmp.csv",
+      "sha256": "2aedb9ca99e1998aacf54a6b35c8fc1dd0747e2f16428d642ce6136519d51ad4"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250411_da_expost_lmp.csv",
+      "sha256": "e717978db7f94b304783ea3c1a77ce105398cec86cb3d9480924e43866de62fe"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250412_da_expost_lmp.csv",
+      "sha256": "e906609b34a027a274dfe557512f7c805fb8ff825c1ec53edd396657f3b16c43"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250413_da_expost_lmp.csv",
+      "sha256": "5b34babe0996d3dcf70a82d6c8f7c1ee9c27b0f89ed6d22042a31dc22af857ae"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250414_da_expost_lmp.csv",
+      "sha256": "cd92aa2c970598acefcd3f4837d4344197ad9fd8cc46095eb26c40701507dbb1"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250415_da_expost_lmp.csv",
+      "sha256": "cb8f90fd31753ab93a74185b6ba138f80d88d5d6380348060700104e95afd1cb"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250416_da_expost_lmp.csv",
+      "sha256": "4848cbf8fe2601fc415ea24824ab142bd1a4619e5d076a36a53e3adbab64a75a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250417_da_expost_lmp.csv",
+      "sha256": "4e5de4af4d4b1b87a087727a3baf604c48ea3d4d756ce1e32704c2479d3ce70e"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250418_da_expost_lmp.csv",
+      "sha256": "0f4a475f913d0355ef2ddbd6654c692001cf6799b744cde7e588c0cd013d9db5"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250419_da_expost_lmp.csv",
+      "sha256": "e866643944628aac62e9c7747ec16a5a2ef636fd9f372e8e5ced668827e6c1ee"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250420_da_expost_lmp.csv",
+      "sha256": "8425e9f5efe34cdc7908e17f496cfe3cb24e1db8db6b93d4b5086dfc3afa6d2c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250421_da_expost_lmp.csv",
+      "sha256": "ef71b7af739a032b1b95722a30921a3e8a0806b73189f369f8be2cdb173d2d16"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250422_da_expost_lmp.csv",
+      "sha256": "9a1e24a32ac329cad3c67a46d21be1b830c2b145d4843f89552e8bec595a2f2d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250423_da_expost_lmp.csv",
+      "sha256": "33ea426ad4ad902cc97b28d4b7e4f9f8d9341586b27ac58e67683438d1dba5bc"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250424_da_expost_lmp.csv",
+      "sha256": "9ab3163d175a9c44f05064e3746c84c0d143f8153aaa500b296062a3aac4e8f3"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250425_da_expost_lmp.csv",
+      "sha256": "9099698938670b285dfe9aa3c4dc78993c70eb684498034df24e90a64658abfb"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250426_da_expost_lmp.csv",
+      "sha256": "af63c73f2178dc1677ea6ef5567df501c1175d7692bafef35565d1ff4b8d432d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250427_da_expost_lmp.csv",
+      "sha256": "17c5250b492a79f40f0f78b6d19c22c9c2d5916e853596f874448cb3588b7106"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250428_da_expost_lmp.csv",
+      "sha256": "67e22c333c151f9291c805305551a4a35516d6a45060795fe9ca0cff166c07cb"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250429_da_expost_lmp.csv",
+      "sha256": "1d1ef70169feeaa43253b2df6082f71b4fd5b58e7509cd1eb07c2d3efd4fe231"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250430_da_expost_lmp.csv",
+      "sha256": "9d4ebc52d0382dc8ccbf99d1875a146797475e61f7737e3a59b1afe8f8503755"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250501_da_expost_lmp.csv",
+      "sha256": "ce110fdf2491a5315c00b8979d90740e15a46124724a502bfa2423705e4cfb38"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250502_da_expost_lmp.csv",
+      "sha256": "7d7fe56f96d41b35eea888e40501dcbbc75ccb1167d6e235de00556edc25e441"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250503_da_expost_lmp.csv",
+      "sha256": "d0338d60bfa0031b0764f5b3bbcc41d80d8861c6405322ee557c76850dc0c1bd"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250504_da_expost_lmp.csv",
+      "sha256": "9363875a29607cc49d1dfecc555f158a2cb25e87a6a4d10648051ce85d982bb8"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250505_da_expost_lmp.csv",
+      "sha256": "b09298d5414b43257612fc0bcc5a41c4f9167ee3df5926dfe0a1859e22f929db"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250506_da_expost_lmp.csv",
+      "sha256": "0609b5c173935c6c6575d3d1f1c03dd0f92591b0acdc9d7d2526fa731e2b9610"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250507_da_expost_lmp.csv",
+      "sha256": "55e7cf7602b72867d6f058dc31ff6089e61d66655503e9f63e2011b22fb6aac0"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250508_da_expost_lmp.csv",
+      "sha256": "f8121de35e5b8bbbf0967dab5da4e2ff57c6e25a5a905032125c13ffd166f1cb"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250509_da_expost_lmp.csv",
+      "sha256": "b412bdd10e122bcb08c38dd32fc48767e0b00dbdf58c3fc4bdc12c93f025ca15"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250510_da_expost_lmp.csv",
+      "sha256": "6a0a1b6f751e0a5bcd9ddcc571b06786494b9894a968e47415866eee4fef423a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250511_da_expost_lmp.csv",
+      "sha256": "0b13b62af01a2440267ad39ff0e067339c7715789129ae9c08230530b7fd5a2c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250512_da_expost_lmp.csv",
+      "sha256": "81cb9639e2b2e68225760b916c794cb74b84dfe357dace4a885382332564b2b5"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250513_da_expost_lmp.csv",
+      "sha256": "9e3b7fd2f83537365298cb291aa01cee6267a60017349b2afd5fef11f54ada92"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250514_da_expost_lmp.csv",
+      "sha256": "9226e53056c475596ff31f41f3ecf0c5cbedf3f418da9ba0989a32fd3f4acd9d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250515_da_expost_lmp.csv",
+      "sha256": "a2b06df5775ba28d36ad91d640ce0cd2ab07b7899589b8c82315419c3e76e834"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250516_da_expost_lmp.csv",
+      "sha256": "fc82c18aba08953c2d734fbb8abe5af7d9553c0aa7c832370c67904383cea0c0"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250517_da_expost_lmp.csv",
+      "sha256": "6ee67b8cb4facf5cec39ba1efd4aef01f459a4664c9f2dcd1f98952a355ef3c9"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250518_da_expost_lmp.csv",
+      "sha256": "128c4a97b12bf82fb77f65d4b95d85ed1dfd7a811c3b61e41775056ac2ed94fe"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250519_da_expost_lmp.csv",
+      "sha256": "9a50c1e7774f82e42379c0620b24b600e326c1db13a3aa331d3b5fd00ecda267"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250520_da_expost_lmp.csv",
+      "sha256": "4cdf103a13cfe1fb74f266e30dffb03fa8b48be1968a835b4727f75991b91cc0"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250521_da_expost_lmp.csv",
+      "sha256": "5e328aec1c9598382909237ad29b105a5bc067d24c7463842e56d845a74a806a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250522_da_expost_lmp.csv",
+      "sha256": "da350215b1f81818e7b5ec694e0f41a402b0d049b92afdf20d52389b86e654c5"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250523_da_expost_lmp.csv",
+      "sha256": "04a57e10819e5693f7bda4cd0133b035e80adb90b07770a8a7b8de8054e9eafd"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250524_da_expost_lmp.csv",
+      "sha256": "6b6b99ebc52f0e49f5cc59f1f3c6175082dabab42b320b092bba10e90a0a3a64"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250525_da_expost_lmp.csv",
+      "sha256": "d92f0dedad31e4eebdc1d3e06cb6a88f66c4d4f60a70c393501c499b7837bf14"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250526_da_expost_lmp.csv",
+      "sha256": "0e4fc1b0fa68edfc129ffeae778126ecf852f63bd51f449f9414085c40a7b60b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250527_da_expost_lmp.csv",
+      "sha256": "3edc61d144925191d428e3bc770e58f2191b5d6b7afe2703644846602ca05950"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250528_da_expost_lmp.csv",
+      "sha256": "4feaa24edad56b760c01f488814256347de1c82d14271ae364620be8227ecfef"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250529_da_expost_lmp.csv",
+      "sha256": "ea3fcb7c71d558d4fc8bee77939b8b673b8b5c4c1b7c1f1b0b4dfe4a72ea45cd"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250530_da_expost_lmp.csv",
+      "sha256": "9431cb64ae8b44b4781146a1ab8259f3a4df977848f79bdbfe06e76fa0fdb945"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250531_da_expost_lmp.csv",
+      "sha256": "65cf9e2f3306a522ca419416c7a684083feb42bc5e28cbf8b7271fd187fa54be"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250601_da_expost_lmp.csv",
+      "sha256": "7797e3758aad0c51db3b5fbcb582df86d4a368634b99299b66c53a39df0ff158"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250602_da_expost_lmp.csv",
+      "sha256": "aa8444f68f378ef418eb9240c4c3b1d3f80b294be1d53cfb184656c40ce16c20"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250603_da_expost_lmp.csv",
+      "sha256": "f5d510d1d569b7614adcdf66efa601eb181c0c8e673e61a848e6f0ae7fc855db"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250604_da_expost_lmp.csv",
+      "sha256": "67c7fcce2384d567178a3a744a925f4f2c83e4b5110d6bc32470046b9a72ee39"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250605_da_expost_lmp.csv",
+      "sha256": "331714747438a2e623efe197972aee3bfc49a06f0b0757f1ca82d56a6ea7041b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250606_da_expost_lmp.csv",
+      "sha256": "4519a45241e06b0cc3343ac3472192d80970c6dccc279861435d8bbd67bf0042"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250607_da_expost_lmp.csv",
+      "sha256": "b538f0b72b25398b4a844ced6de6483583e75d4ad99c108815c46292e27f596f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250608_da_expost_lmp.csv",
+      "sha256": "d90b8d944be00d6c6c2cbc81338ba79cd2c496e0ac9d834d899b0ba760f56d40"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250609_da_expost_lmp.csv",
+      "sha256": "027dc7adfaaaf7d8634c1b3d4dcf459990d89bef0ae0ae96bd1f760e8b8740b0"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250610_da_expost_lmp.csv",
+      "sha256": "9cc83045fefcad5cd9adb70516131ff853db9bcabe44a8dbbbfc36d421b71f50"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250611_da_expost_lmp.csv",
+      "sha256": "4b9940c48a910200cd4d107649ddb9ed53cc7276f9b7582aa7f8c8baa79243d2"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250612_da_expost_lmp.csv",
+      "sha256": "ea396026d1b2a31f45b1029871fcfa53537aa099e2c6a0062085a172c57eaa10"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250613_da_expost_lmp.csv",
+      "sha256": "62026acd4086aac8a5c8160aaeaa9cb88b2749138cf27c77ea5f6b117dedcadf"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250614_da_expost_lmp.csv",
+      "sha256": "41513274b580d09424282af5787ef4dde20935137bde8dd29b252e216e5f9684"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250615_da_expost_lmp.csv",
+      "sha256": "cd1775c16f2bed2e3977bb5909dbe1676decc70b95d4c8f84bfa141aef9f7718"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250616_da_expost_lmp.csv",
+      "sha256": "21357c500c55361116f490cdf3367ca09ad3897a9d879f71cc6fcdda318a7eb7"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250617_da_expost_lmp.csv",
+      "sha256": "955719e974ec2b98af339e2731248d7645e321265d06b953f610ae357c64adb6"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250618_da_expost_lmp.csv",
+      "sha256": "c957d43b1737f507835a7bdde973665e45a8b0800deb7c8fc536bb85815e2d3d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250619_da_expost_lmp.csv",
+      "sha256": "5fa9aced90bf53222d286886431b0f49ebb12cc6bf7faf2e5fea47c4af348c58"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250620_da_expost_lmp.csv",
+      "sha256": "7613ce8ea18a3367cc3ea58a6c8cf28538fa9000481f5fa8fb19c8efadc035aa"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250621_da_expost_lmp.csv",
+      "sha256": "b690dfab75546a059d6b44daf5b61311640790623a3e9dd01d4bbad3790434cd"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250622_da_expost_lmp.csv",
+      "sha256": "1a29fb6fd990a79b0cacc74ae4e9819abea7ff7c4ea289ebc090b6e7970beef7"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250623_da_expost_lmp.csv",
+      "sha256": "c3721cd07c78d9d6143b73b7cadb742a9123bf8e9b2bd807fe57eb9063046eeb"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250624_da_expost_lmp.csv",
+      "sha256": "043e79717122d4d521a00a47db963363d7e59fd8d41c8ef0602699bae69ebf16"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250625_da_expost_lmp.csv",
+      "sha256": "af3def0b5c92aaee570706f5fa4d1b340df93874c42ecb74b581a61fb13e1eef"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250626_da_expost_lmp.csv",
+      "sha256": "e54a64550611d0486ffbafff30ee7169807446128122018a6a8cea3dbf57d76b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250627_da_expost_lmp.csv",
+      "sha256": "b14feca85c3211aabb153573bf749d29448c531601b150f827aa0886cfd189d8"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250628_da_expost_lmp.csv",
+      "sha256": "3434d3530515cd6b7a23b841632f712eebcf030eb77239bc52c5a2da1a2faa17"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250629_da_expost_lmp.csv",
+      "sha256": "c44b71977dcab0c499e3ccf019038ee8419741742509c61958920acb987534a4"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250630_da_expost_lmp.csv",
+      "sha256": "75865f611f99d839b68729a8a3a14bc0548b9616116a457bc08facde289a514d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250701_da_expost_lmp.csv",
+      "sha256": "b1ca71cf659e7c361ae2b12dcc035520bca0102eae8614f67bfd4e10365ae63e"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250702_da_expost_lmp.csv",
+      "sha256": "974f608a1085a0d75e190610cb7652959d53c1e96e99417609933bff7caa4c42"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250703_da_expost_lmp.csv",
+      "sha256": "5c29c80a2ca79e4dc95454edd60a0d4cd0d74eb0bd8907f54da1a51a520f2279"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250704_da_expost_lmp.csv",
+      "sha256": "f3e6bc2cfbf5121cc89c173900b7ca0895b6aaa761b0f6e6d734307512d7493a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250705_da_expost_lmp.csv",
+      "sha256": "e73b3001c6f5eb12ae560b9004088e67e570fddcc9988b8c56776f95964c9662"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250706_da_expost_lmp.csv",
+      "sha256": "85da7f2b0a009e6b0509d633d1122ae2b51f2a918a177742f3d31b0c7934234b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250707_da_expost_lmp.csv",
+      "sha256": "e12271afd0aec0f8e3d8cc69c1e4a80c5b22f7cd74a273f4185c71fccaa7160f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250708_da_expost_lmp.csv",
+      "sha256": "f96f72dcf0dd0f81e5a8a9b0b992607dca7a8c11cb2a1ba28846029d69df5e26"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250709_da_expost_lmp.csv",
+      "sha256": "53ff44828185f37ed59054e0b67b93789b87e13c31df4d8ead32777b8ea5b21a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250710_da_expost_lmp.csv",
+      "sha256": "64815979aa785e58989ad2489c1b83233c73f0746edb8f6303c9c36836827478"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250711_da_expost_lmp.csv",
+      "sha256": "2d4e241591c32b19661a67ee0e6051d3af19117b006ac5671a3f0d173d4c24b8"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250712_da_expost_lmp.csv",
+      "sha256": "848e532488e0af0450446f483804e591e690d6546ac8028974aacda312e3eced"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250713_da_expost_lmp.csv",
+      "sha256": "04dac7f1ab7a88fdaf5e8b150beeb5ceaaf1bd39907e3ac692c3a251c488a84b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250714_da_expost_lmp.csv",
+      "sha256": "d0933273a1ce49de2468bae0b78d628ef359de4b4a22300524edad628573d518"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250715_da_expost_lmp.csv",
+      "sha256": "51428037e0cd9626938c9f2e012c8a8545e55b2e68a29201bba6906bd756c6e3"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250716_da_expost_lmp.csv",
+      "sha256": "f37a8d3c335b59e1dee3f228bbfb416ce67e5e2e3ca56b220b18ed0825c607e8"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250717_da_expost_lmp.csv",
+      "sha256": "633efe7fe5f9af98e48a357d4a0bc293b064a12e859c1985fb6e7d979ff28f65"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250718_da_expost_lmp.csv",
+      "sha256": "57869e2badeae67bee04c0f67f524a968a896b17ed2fa4136459bd7a0d798cbc"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250719_da_expost_lmp.csv",
+      "sha256": "7f16b365379dd9a09b2160b9d3453f08ecae06e40491245fa9fa511b76a1201b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250720_da_expost_lmp.csv",
+      "sha256": "f3df55721ba18de8ba180ff5f2df2112568d059df5e05d1fe10e05fc4d29325f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250721_da_expost_lmp.csv",
+      "sha256": "7b62f5f30dbaa395f4399a5c8a7f0e5f42a40e6739aa1edbf59fb702c7154b06"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250722_da_expost_lmp.csv",
+      "sha256": "fac2f78bde68387f9fd598253d4cdc2804dda6d9be2c63f5463e250e6e60e802"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250723_da_expost_lmp.csv",
+      "sha256": "f8a5cc10706b2f6f966f00b540a034aff96bc93ed2100f9aabbe3252bdf151cc"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250724_da_expost_lmp.csv",
+      "sha256": "f0d4d6bd2bd3ed7e0670a9da808e11dc929db56821d976f23e46064c4734c577"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250725_da_expost_lmp.csv",
+      "sha256": "c0bd0f3e2f20aeefbc506098ac08c01535c28c0dbaea3aa0c611986a7f8b01df"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250726_da_expost_lmp.csv",
+      "sha256": "1385edf19c8dd4b3e8a64d83a9292e081778742a57ba8142e3352aec60fc9c88"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250727_da_expost_lmp.csv",
+      "sha256": "745a251dceb5c3ddc3ffdeff01ff8e23f987d0c14fed7517cb74b77d61368ed4"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250728_da_expost_lmp.csv",
+      "sha256": "3f0337863f4699c1d71cfd062166cf63111f3c4ebd960f765901a7dfd83e8e53"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250729_da_expost_lmp.csv",
+      "sha256": "6a6454e372d9f0f2d51e795b6c6f51b6a48ef301e7ecb016ff7b7506dbe2e1c7"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250730_da_expost_lmp.csv",
+      "sha256": "44102dbe3536916905f3f3443bd1aa847aa1837142d38075a448942abed27bc2"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250731_da_expost_lmp.csv",
+      "sha256": "8beeb401086cdb1bf0c4f87bc495013db8a59bd5bd323675830ce075f76d48ab"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250801_da_expost_lmp.csv",
+      "sha256": "0a74756f6c53c31b4c99002f2f3422a8edabf2d908a8e126899ced58cd6a659f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250802_da_expost_lmp.csv",
+      "sha256": "ff59bfaff91f9533a595bb0ecfb49c6bce8701862a317052c06ecb978ab85f15"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250803_da_expost_lmp.csv",
+      "sha256": "a482b6796611fa91ffc98ecbf406c2350a469ae33b7e74de94e3c2471a3c79df"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250804_da_expost_lmp.csv",
+      "sha256": "5f1723d9cc8883dfd2c5a23b351e2961fe90200b98ce5f46bf5ab5513715802c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250805_da_expost_lmp.csv",
+      "sha256": "c0630a80acbd57ce905f1240e52baeb64b643cc0f6df728ff35cf3ca01dd37be"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250806_da_expost_lmp.csv",
+      "sha256": "33641643fb7f4f27b5ce9304513d2db27f28ab371275a04ea68bb4b13e293e7d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250807_da_expost_lmp.csv",
+      "sha256": "abd41718f34e6b90cf2bcbc39008ae1578900320ce20c6a4043f2782e8db99ab"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250808_da_expost_lmp.csv",
+      "sha256": "9106c58af7d9c059f270d1208b0e2bfa544899a91e3f881dde69fff310b33121"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250809_da_expost_lmp.csv",
+      "sha256": "e8fd81683bf3791b3bfad36c9d2e64293d2836ba8245d727b60584db54d5f565"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250810_da_expost_lmp.csv",
+      "sha256": "c5c4525f51aa099d2b6a662c6399492e842fbd53ac2cc86e64040db12c32fd31"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250811_da_expost_lmp.csv",
+      "sha256": "d6152d808397be7b56c7e79ae14e9f94dd78e5347c01e3ad44e16b68654b9cbb"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250812_da_expost_lmp.csv",
+      "sha256": "9a46ed8bdc7a13c7d99b9949ba0cf50db3a1624ed57cba37e0fc81b47636e6ca"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250813_da_expost_lmp.csv",
+      "sha256": "81930f3d6d2305dd452a2b3da4a51f1227c01a8537e3c9a0fe4aea8a28d0c056"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250814_da_expost_lmp.csv",
+      "sha256": "d67df34449df6b62ebe0f534ab7ebdf174a20654ecdd923db01ac1fba4bfcca1"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250815_da_expost_lmp.csv",
+      "sha256": "2e557398e46a27d82dd993df6fec8f02cdfea891d01b622866383568d922f359"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250816_da_expost_lmp.csv",
+      "sha256": "5b6cf23fb9044c6f8344ea38b1cb279baed6e697c66d2a4538c5e698bb9195fe"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250817_da_expost_lmp.csv",
+      "sha256": "6f11cf917532499553cddf0e71c064eaaa9e8d8380960560c070f373a2e8696d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250818_da_expost_lmp.csv",
+      "sha256": "e773a874f5bb62ebc633482b52feaa97ec3f44fb5d30b44b846b3f43defa7dcb"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250819_da_expost_lmp.csv",
+      "sha256": "d0b089b05065be1cf933375c7c26af6c370d0e2da00198f6255cad27cd27d3e5"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250820_da_expost_lmp.csv",
+      "sha256": "08ee5a4d63bb0da0f324dc683a83960ae6f14397411833726a749bb8fa2ace27"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250821_da_expost_lmp.csv",
+      "sha256": "f2f2ac76b0cc8bea49faab926ce0851b4b6c10e7ad7a2f23ed040777246a4614"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250822_da_expost_lmp.csv",
+      "sha256": "061a8fabbd116989b5f20ff0059954ac5952c8253a446ed313c5b7a25cb18b99"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250823_da_expost_lmp.csv",
+      "sha256": "de1b4e21f9465b2c47709c8d4459ba821e4672ebfdeaad480bbc2ff88728a0ea"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250824_da_expost_lmp.csv",
+      "sha256": "5d093e5c770a3e5beaa2912f2d1319430fcdeddfc4768d0fc9b726280b16a95d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250825_da_expost_lmp.csv",
+      "sha256": "5ebf0d3fc00453565055c3fed31a921b8da724c9146eebd20dbc030e925d23aa"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250826_da_expost_lmp.csv",
+      "sha256": "b2c19e026bfa24df9702e943c1e5ebc44fc96fc0f26903982f1d2f2d806276d1"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250827_da_expost_lmp.csv",
+      "sha256": "a7dd6ebd8655997b81fa36bc7c6976d6620c40958aab32196fb573c1b6ed5aa5"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250828_da_expost_lmp.csv",
+      "sha256": "b9da6f1fd826cd06d0a19dfc68b5fccb0871ca083323e9fa844545ea78d15895"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250829_da_expost_lmp.csv",
+      "sha256": "f72862d1ed7793b36607646c5f3887c93baab17eea012fd511a4847ac1a1000b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250830_da_expost_lmp.csv",
+      "sha256": "398a2668eee32a0f33e8c03a0caefe8f82843a794acfbc193a07c33e9c77f154"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250831_da_expost_lmp.csv",
+      "sha256": "7bf449e3b543c00838a38ea82d312f30671041d4e430809ba6415b5f764ee877"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250901_da_expost_lmp.csv",
+      "sha256": "4c35ebb6b067c186a29f9443033715d5ee8501ecbba1cfba6e6f2d892c9215c7"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250902_da_expost_lmp.csv",
+      "sha256": "07aa22dc90d45b274b02c29542e4823a32e4ff8b5ab4798772dcd9cdf7544a02"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250903_da_expost_lmp.csv",
+      "sha256": "b378e647ac1c657b7be51135571453fa14070c033ae858b5921a24a2bd8ac376"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250904_da_expost_lmp.csv",
+      "sha256": "42452992eb6322510f4ff4ce6ada468f2eca0f151359a374857a7892f648e4cf"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250905_da_expost_lmp.csv",
+      "sha256": "802cbd192ef0eda56fd7da2521e60db31ce074d70efb40fd5c6db88f620c4ff5"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250906_da_expost_lmp.csv",
+      "sha256": "b0ba6c17368518bcea3a3f03ca8053192da7e3a4a8a055d32abc56c08b7edf7a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250907_da_expost_lmp.csv",
+      "sha256": "1b3abd37018d8b2a4fdac74be092f0b852c2794267d06434fe5b212a60cb67d2"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250908_da_expost_lmp.csv",
+      "sha256": "d794722a62c65dfccea6b084d598a4cc82887488c9f7e6117bc5838e57c22f58"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250909_da_expost_lmp.csv",
+      "sha256": "8dad19be2a285938f03d2d322e94c527fdd6bf9d980371f3bdc8629d65cbdff1"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250910_da_expost_lmp.csv",
+      "sha256": "b3524638037fed383cc0af148947a71cbeddd0bf4b4f00609bdc5d2d800c00ca"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250911_da_expost_lmp.csv",
+      "sha256": "37fd1391a524026b764883b0758749452e5a301c8e65609e0fa9da48082cdc3a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250912_da_expost_lmp.csv",
+      "sha256": "f8c6c34c26e126c6306cb79dc38587725b3906f705ddea350d7bd1428ca14d41"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250913_da_expost_lmp.csv",
+      "sha256": "4553c5b402b9e0334d445e564a64df486e331e318f37c458fdee6d951a9e15fc"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250914_da_expost_lmp.csv",
+      "sha256": "85a0b4a6e3934ceaaf5b145b1daaf62d0bd759d23a6faf35a621cef967b1b75e"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250915_da_expost_lmp.csv",
+      "sha256": "490890687a2dd8c2577cbfad3cec981621470f8639b6bfc4ef3d02ba020b21fe"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250916_da_expost_lmp.csv",
+      "sha256": "cd2d0fa00ecadb27cc601996ecc4484a3dfd9e967374897cb3af613b5fdae865"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250917_da_expost_lmp.csv",
+      "sha256": "6bb16b9908ecc1dc26db1449553ff0204f5b03c5e67a8b9374a012ca6bde281a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250918_da_expost_lmp.csv",
+      "sha256": "0aab62ce7f4782fb4645dd49d048a65b5ee2ab866a953b88934eb12ea2a500fc"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250919_da_expost_lmp.csv",
+      "sha256": "6c5e58cf152248454b0e4c41c191d095d99765accc9ca6b97047fc720e2e9c00"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250920_da_expost_lmp.csv",
+      "sha256": "c87c837ac87b562606fe3e92041acaa6e4cd7ef4d3a4d689d3aaa5aba6274c53"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250921_da_expost_lmp.csv",
+      "sha256": "10466a6b3584ef1d87827ececafb0a1b1e16541c61e4d20fc10ab7ab1b44e428"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250922_da_expost_lmp.csv",
+      "sha256": "2f3ae013e0aaa5f7f081121bb99dead49c221addab830511a29fb00d8808bf2e"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250923_da_expost_lmp.csv",
+      "sha256": "b0fc2a2ec7888e605f5dd29eb0dd4e2649521c765bb5e9a1baff7906a5c8778f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250924_da_expost_lmp.csv",
+      "sha256": "71ea0d19f05d2d07779ea14b887bcdd7e46f7172a00d7267f2ce26749e30ce5a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250925_da_expost_lmp.csv",
+      "sha256": "5929da05ff4ce04696515849480cd86abbf39dec76741eb54a0903fa8da8102b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250926_da_expost_lmp.csv",
+      "sha256": "4bcf24704c7428c4bc7907b53f7145e3ee3c7bad767453ad9f2bd628f9a6ab3c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250927_da_expost_lmp.csv",
+      "sha256": "72255efbfcbd9927c98e372338a6dafd5fa44604bee5f8fff26423d716a52398"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250928_da_expost_lmp.csv",
+      "sha256": "9df8b4f5669a04844526c64a07a307a144d533dbaebd6f5a87d456d78285a129"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250929_da_expost_lmp.csv",
+      "sha256": "2a671885c7f4c1ba3633fa2d2adcff7f2042767eb760a104c27ee86e421d9cdd"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20250930_da_expost_lmp.csv",
+      "sha256": "4a35215998d2f37a3d54655effafeb28312810d21fd51c2987281c89d5e77095"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251001_da_expost_lmp.csv",
+      "sha256": "6d0f96c951c7c0678d3c20b30dbdad58178d9c851a0cc5c7e2706cdc04cf7e49"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251002_da_expost_lmp.csv",
+      "sha256": "4c3d9ff8a03b91cfcc8b3eb7aca3fccf691afc938d1eb9ab7ccacf3572056b5f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251003_da_expost_lmp.csv",
+      "sha256": "9ae4d1d816666c9704ceab91757ce4d89bea5248dde181f17f1449e5868b7324"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251004_da_expost_lmp.csv",
+      "sha256": "8327b1a37dc2c836746a65c63d591a0f3e3b19125be220f981a9bd1426b9a976"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251005_da_expost_lmp.csv",
+      "sha256": "891379080ce27a24f587173f7f2bfa077b7e84d70d40a83b7d6e0d8a5d7dda92"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251006_da_expost_lmp.csv",
+      "sha256": "2cfed5cd12b7a96da2920859027f8f1ffb3b41f73edd6cd7c0ae150d643db852"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251007_da_expost_lmp.csv",
+      "sha256": "4e056562a7946dd2df52308fc105e4bb42aa214cd225261ccb8286b09195a7a3"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251008_da_expost_lmp.csv",
+      "sha256": "60b2642d348ba1c50d83b20804af50e5efa7d33878b74fcdd1f2be41ba7b8130"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251009_da_expost_lmp.csv",
+      "sha256": "ee486ea21f13d72f300fbb186163be048af6e8d6e7b4676970b637296a277ca6"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251010_da_expost_lmp.csv",
+      "sha256": "0e7c298f845f0bb5082be4a72d585967e3883b19d6df3eea850651e1ba004a62"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251011_da_expost_lmp.csv",
+      "sha256": "ed649016b02e7663814ed3a4c2cc6eb0ea401175604a3395448054ec6092fbaa"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251012_da_expost_lmp.csv",
+      "sha256": "fe452bec573a5d75496062dd02e38265e3ae6112f139452fc4a6f4eb4296ac8a"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251013_da_expost_lmp.csv",
+      "sha256": "40622a6e3c2ed21d58e41f53f7a5e4d40595ba927a04773f75a90242a8c22d47"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251014_da_expost_lmp.csv",
+      "sha256": "3ac62e99cc565565b322898e3f0cf4fc107f7eea821c25a95ad0657ed402185c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251015_da_expost_lmp.csv",
+      "sha256": "39236e3f9864eb16c4253f94364f21612131ac1b75bf66fc957bf70a64eeb82e"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251016_da_expost_lmp.csv",
+      "sha256": "cb502535596ad1c7f1ad513f0fdbe99e2cde41e3dd4c7735fc1820890f77ef7d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251017_da_expost_lmp.csv",
+      "sha256": "57a8c0adb399a2c12f48830dec4758edaeb70096e6bd2eee4ecefbbb9c2de376"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251018_da_expost_lmp.csv",
+      "sha256": "0b2cf36317205a52adb699dd7d543050527c80828f634b130dea655015eab87c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251019_da_expost_lmp.csv",
+      "sha256": "d13fd67c3197845b28bf5fc546380628c4984896f3ea38a8670aed1fd52a67bb"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251020_da_expost_lmp.csv",
+      "sha256": "f8933df761653689470daad16885b0a9a28aba7b62f69cc8d1d3c8505308b3e4"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251021_da_expost_lmp.csv",
+      "sha256": "ebfedbf84e6bfce76962c86403b1f3e14922445b632a3c5ba964326269a7579c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251022_da_expost_lmp.csv",
+      "sha256": "7a4138eee633a97a7fbd3f82a4281c773fb73ba63dd9f678c34cf925631ca5d4"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251023_da_expost_lmp.csv",
+      "sha256": "05cd56990204f1295177572599fa14b6ae8c7a1591cd8f5e90b9c201e929fb97"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251024_da_expost_lmp.csv",
+      "sha256": "798d3795c497acabe7621f2f8c116b1da9f8ffb1c996401b7c2dbb9af10927a8"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251025_da_expost_lmp.csv",
+      "sha256": "3f2327ca43c17c53faf851eecb257c20fa79674a854de2a22e947b1d635333f0"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251026_da_expost_lmp.csv",
+      "sha256": "9a029a4b69f864e5102de1a2749325fb4d58684aa3033cf91c084fee975dd5a5"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251027_da_expost_lmp.csv",
+      "sha256": "b92228c817d5ae0b24ec2edbcdf6bb98c1d62bbd21ffca0138dc4e09183f82fe"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251028_da_expost_lmp.csv",
+      "sha256": "d2a25d32255d4a59724bdcc8bf0ea2dbdb8a557681047c8532bfc0971391a2a4"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251029_da_expost_lmp.csv",
+      "sha256": "824ef394a11ef009e7ddba9a6bccbdda743e988843e4572f88827d541c506e48"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251030_da_expost_lmp.csv",
+      "sha256": "7e209248d945e81d624d2d45d6516063c7629f9d46325650e26b2518321d3a58"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251031_da_expost_lmp.csv",
+      "sha256": "d26ff4c5e129a645aaf1ccdd38517745574c3c46d9570ddb72918d691e1672a2"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251101_da_expost_lmp.csv",
+      "sha256": "06965b95c009b8b6853e7eafe808e362aa1238f615c2db3649384b61cab3479d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251102_da_expost_lmp.csv",
+      "sha256": "82e4fd18123dadef9d82c67f0214aa88973375d249fb346806ff2e29f795d849"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251103_da_expost_lmp.csv",
+      "sha256": "884caac72a0d76dd4d3d00c3d8a095db5068eb06864726267ff99a669751a351"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251104_da_expost_lmp.csv",
+      "sha256": "5cf477959498d05dbb953079edde5d4219e83b9b90af92aa2baabdaa9b45c788"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251105_da_expost_lmp.csv",
+      "sha256": "fb61d188411a2a73cb1d024fc140275234d09c736c9418378012c34cc82a4295"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251106_da_expost_lmp.csv",
+      "sha256": "1aef28fd076ae56795fa9d05f3d9ce56a1bdd5ab1142a97534404d0445ba4391"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251107_da_expost_lmp.csv",
+      "sha256": "5231ac1ff12b1a952c403e5e36d2a86f0dba3f893f64397f7f11aabfea3f9d0e"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251108_da_expost_lmp.csv",
+      "sha256": "2a1f3743a0d6a1f0b7f76f7b442eea638278575d4c33202d42ee53759122d773"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251109_da_expost_lmp.csv",
+      "sha256": "a4782f13956d0823d792a2dd80742fa6d8a1ba0a399a1f2f82c6c359b3a813c5"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251110_da_expost_lmp.csv",
+      "sha256": "4a7fd02eddd25241b7c21cd848ba190c0f6ca43ca8f121ce0f2047492e11e841"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251111_da_expost_lmp.csv",
+      "sha256": "964e5d6d6b27132ef09c6b2a4583a7d6a8eb73e3e23c02d82c40464d1a885966"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251112_da_expost_lmp.csv",
+      "sha256": "4ca65f31bd1477b594ff05b7648bd6aed1465f5c7824d6fe9c532dd7283b4726"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251113_da_expost_lmp.csv",
+      "sha256": "e9647028171c910c478a903cc5b4c62e0f4dba4e59482d1b11e4f80a25004e8b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251114_da_expost_lmp.csv",
+      "sha256": "b9efe7827de5cc0d6f068e64c4faa018bffd60865cc19e51bc67b613ac3bac70"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251115_da_expost_lmp.csv",
+      "sha256": "3f78fe4c4d04f1e04cc192fd1b67336ffcba98cebf19ec0c1805165024a2d3ea"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251116_da_expost_lmp.csv",
+      "sha256": "2e7b2556579dbf7921de49acff19223914575eae50e79e2540edabab6236664e"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251117_da_expost_lmp.csv",
+      "sha256": "f7a7e8a58862a323f9ea8b1b54926bda886fc4e5f544225173b2031f1902bccf"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251118_da_expost_lmp.csv",
+      "sha256": "9f46ffdb758af63c8a8049ea673a1b2108d28f96404e7ca42ab1234ae234511b"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251119_da_expost_lmp.csv",
+      "sha256": "526fc5d714c62dab6cbe43269b219e30cd813b1ea32871b31170aacb2dcf9d64"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251120_da_expost_lmp.csv",
+      "sha256": "aba94df70ebc3af112f798645a8871272dc3db81e04d73a42dee77ab8bf4bda5"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251121_da_expost_lmp.csv",
+      "sha256": "530a14fa9ba13787070e626935bf82277d9ad4a8d521361caf21df953996a90f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251122_da_expost_lmp.csv",
+      "sha256": "3cdb7d320eb2509184aaaa6028141f1508595f5e93050887226cc7b8b546e9ff"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251123_da_expost_lmp.csv",
+      "sha256": "d7bb21c02b1797a1d0b9c23dab4b70c74157b5ea4fb9f030495fdcc89467b777"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251124_da_expost_lmp.csv",
+      "sha256": "390c42341950a447338fbcc0a22059bbe9dfc96f6a336da7e3ab6950d5135216"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251125_da_expost_lmp.csv",
+      "sha256": "b1d26b55cd685d1718cccf6e9287fe1230e708687b36c8b30be26cf2de972eae"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251126_da_expost_lmp.csv",
+      "sha256": "c59aae910e55c4674446086122bcd7e3732195c1194658b39edbb4c9aa860147"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251127_da_expost_lmp.csv",
+      "sha256": "0885df64150e7614dac7a17dec65a3a0f2ef54d383a08295135d78bca141d9e4"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251128_da_expost_lmp.csv",
+      "sha256": "c0201b83a10af625428368e2fca41328544de415c10e1ceb65fa39b5f3237f5d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251129_da_expost_lmp.csv",
+      "sha256": "e2f9ee4c94b0d8f9786d0ea3ab49e8645f569e582b86059429a6a19581db39a6"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251130_da_expost_lmp.csv",
+      "sha256": "a70cfddd00789fff76f0a599ab9d875e7b60e8cc7d5dd18a140ba0f80d1b1b06"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251201_da_expost_lmp.csv",
+      "sha256": "3b76ec51a8bf93a4ffbba46ed766855d5c23fd43ed5395cd41c442285501f39e"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251202_da_expost_lmp.csv",
+      "sha256": "9fd3777e32a274d278b15f329cfdb993d98903e9fba4b2b3e270c49ffdf3adb8"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251203_da_expost_lmp.csv",
+      "sha256": "28edb6ac6dc14b4c37bd9734dfb803fba3e053c7385098f5f146a294df94e4ee"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251204_da_expost_lmp.csv",
+      "sha256": "93d82bb26b8ce0ce7844a42e24404e8a699116041a105dce8fc4d9a3b0d46bc0"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251205_da_expost_lmp.csv",
+      "sha256": "2ead4f110c7259824f288e6aa98d384b5ad459ec1d4ccb3338ce930d5773a0ab"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251206_da_expost_lmp.csv",
+      "sha256": "ce61baaaca88c74f21271b87f447462dd89bb843335ca2794bfbd626564cff1d"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251207_da_expost_lmp.csv",
+      "sha256": "f1a24b58b26eb523607fa32a8fc8e550918ddf0ac21fff5556e8b5f7ca6c1483"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251208_da_expost_lmp.csv",
+      "sha256": "78d348e1e964fcc8b38cd7ee098c1759a94043b5acf05a9c99dd4463d6ff9861"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251209_da_expost_lmp.csv",
+      "sha256": "fca7a0bda53db4d908158bdd825fcdcff48f793364d1532d4da72de70ecdd4d3"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251210_da_expost_lmp.csv",
+      "sha256": "ef5c99dbf6b1211e6b640d5fa391c279930200f441bc5ed7898b06f580791467"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251211_da_expost_lmp.csv",
+      "sha256": "4dc90bd55171ed52888443f89996946287e41d4f74b1bfaaa406a3f3ecf5b789"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251212_da_expost_lmp.csv",
+      "sha256": "536c091331bd5eeedf5b6d5a9795dcdab8ac73af1a59dc11723445b8011552fd"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251213_da_expost_lmp.csv",
+      "sha256": "3d4013406fa81f69413d501ecab7a6cbcf8b49ba74aed5fb38dd8639c6310697"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251214_da_expost_lmp.csv",
+      "sha256": "06872d8f7a5b76b91626b97c92b17a9d1734d240abd024b44c33765025c6e643"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251215_da_expost_lmp.csv",
+      "sha256": "243502afabf82b53dd0b4e8939821432592eca2c7c2eb98422d71e5056560a8c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251216_da_expost_lmp.csv",
+      "sha256": "2e66585e48128c31ee1633ea5273483ff7da8a1a8215fa65eccfc7b5cbab530f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251217_da_expost_lmp.csv",
+      "sha256": "739e06e16091bcaf7b7dab1e2c2f08025732ee9c15cc4ba6017ad5cd0bf1aea4"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251218_da_expost_lmp.csv",
+      "sha256": "0d17536fcb8eaee523f98e3bc117522d28c7b6ed00b6e8cc2e1aa777e88d8d19"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251219_da_expost_lmp.csv",
+      "sha256": "2ecc7e050eddfcbb9abd81d1c1f350fea41b26bbd1ca45ef06a23a0c6dd3b97f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251220_da_expost_lmp.csv",
+      "sha256": "a32c0cf0f82babf101d1af579ae1573595517558b8f580b422c8a2e089bf0647"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251221_da_expost_lmp.csv",
+      "sha256": "3094749b74bad3ee1ad0b5ec2defe59de84b8e66775cf596f19629abf955f1d3"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251222_da_expost_lmp.csv",
+      "sha256": "212236e7cae30e6ec128dd7ae1172369ab3b69bc3f6c01d1ccde63fc916a7584"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251223_da_expost_lmp.csv",
+      "sha256": "1a07b197db495f11336c5b66012d494e256c88cebfd586516fd230c509dc80ae"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251224_da_expost_lmp.csv",
+      "sha256": "4eee5466ce55ead53cce587d7c621a88d40b5a2f1f3f508f4cc344430cf394c5"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251225_da_expost_lmp.csv",
+      "sha256": "ca214c4fafa62c927e57c8088e9f1a1e76f035cf613481dfa89ac7a4d3d8ba9c"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251226_da_expost_lmp.csv",
+      "sha256": "527957b5412d876d5dafcec413fbbc49e1080ced4f11a452b391029400761e2f"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251227_da_expost_lmp.csv",
+      "sha256": "e39aa51ab73ed6c6275fd14c7075280ae31197c49ec476b50c90357fd88e43c1"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251228_da_expost_lmp.csv",
+      "sha256": "42587e1c7e44621a236b0542dc72ab4c53f807a1e3af91ad654aa3b95f54f07e"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251229_da_expost_lmp.csv",
+      "sha256": "b22f84651ae9a8bff908fbdd91ca917d51cc46351d2da7ba2c7df788f0923d01"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251230_da_expost_lmp.csv",
+      "sha256": "c73aebba489a9013839fceba7790b925da4925b6f64f8cf0692263a4692ccb23"
+    },
+    {
+      "url": "https://docs.misoenergy.org/marketreports/20251231_da_expost_lmp.csv",
+      "sha256": "5c35c7a0388349ca69082488ed290fd1c7526090269b183f39f9d27ff1e0655d"
+    }
+  ]
+}
