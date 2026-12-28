@@ -1,13 +1,13 @@
 # Annual PJM / MISO model
 
-Run `python3 energy_cost_to_serve.py` with Python 3.9+ from any directory. No extra packages or internet connection are needed once the data folder is present.
+Run `python3 energy_cost_to_serve.py` with Python 3.9+ from any directory. No extra packages are needed. The hourly PJM price file is not included in this repository (see below), so add your own copy first.
 
 ## Coverage
 2025-01-01 through 2025-12-31 in Eastern prevailing time: 8,760 physical hours, matched by UTC. PJM AEP-DAYTON HUB day-ahead total LMP; MISO INDIANA.HUB day-ahead ExPost LMP. Both use exactly the same assumed customer demand.
 
 ## Files
-- `data/pjm_prices.csv`, `data/miso_prices.csv`: active full-year inputs.
-- `data/raw/pjm_aep_dayton_2025_original.csv`: original PJM browser export, including one excluded 2026 endpoint.
+- `data/pjm_prices.csv`: hourly PJM prices, not included because PJM's data licence does not let non-members republish them. To rerun the model or its checks, download day-ahead hourly LMPs for pnode 34497127 (AEP-DAYTON HUB), 2025, from https://dataminer2.pjm.com/feed/da_hrl_lmps and save them under this name.
+- `data/miso_prices.csv`: full-year MISO input.
 - `data/raw/miso_2025/*.csv.gz`: 365 unmodified official daily reports, losslessly compressed.
 - `data/sources_2025.json`, `data/miso_2025_sources.json`: source details and original-content checksums.
 - `backup_before_annual_2025/`: original weekly model, prices, and chart.

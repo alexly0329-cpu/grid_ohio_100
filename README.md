@@ -27,3 +27,7 @@ After this, every push to the main branch redeploys both sites.
 ## Run locally
 
 `npm start`, then open http://127.0.0.1:4173. Opening `index.html` straight from disk does not work, because the page loads its data with `fetch`.
+
+## Data
+
+The site only loads the results in `public/data/`. Raw hourly PJM prices are not included, because PJM's data licence does not let non-members republish them. `research/README_annual_model.md` says how to download a copy to rerun the model. `verify_website.py` needs that file too.
